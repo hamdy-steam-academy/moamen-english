@@ -11,6 +11,9 @@
   var KEY = "moamen-eng:" + U.id + ":v1";
   var TOTAL_VOCAB = U.vocab.length;
 
+  /* عزل اتجاه الأرقام: يمنع انقلاب "0 / 35" إلى "35 / 0" داخل نص عربي */
+  function FR(a, b) { return "\u2066" + a + " / " + b + "\u2069"; }
+
   /* ---------------- state ---------------- */
   function defaults() {
     return {
@@ -216,17 +219,17 @@
 
   function prog(id) {
     var p = 0, label = "";
-    if (id === "vocab") { var n = count(S.vocab); p = n / TOTAL_VOCAB; label = n + " / " + TOTAL_VOCAB; }
-    else if (id === "defs") { p = S.defs.best / U.definitions.length; label = S.defs.best + " / " + U.definitions.length; }
-    else if (id === "colloc") { var c = count(S.colloc); p = c / U.collocations.length; label = c + " / " + U.collocations.length; }
-    else if (id === "syn") { var s = S.syn.best + S.ant.best; p = s / (U.synonyms.length * 2); label = s + " / " + U.synonyms.length * 2; }
-    else if (id === "affix") { var a = count(S.affix); p = a / U.affixQuiz.length; label = a + " / " + U.affixQuiz.length; }
-    else if (id === "verbs") { var v = count(S.verbs.mastered); p = v / U.verbsIrregular.length; label = v + " / " + U.verbsIrregular.length; }
-    else if (id === "expr") { var q = count(S.prep); p = q / U.prepQuiz.length; label = q + " / " + U.prepQuiz.length; }
+    if (id === "vocab") { var n = count(S.vocab); p = n / TOTAL_VOCAB; label = FR(n, TOTAL_VOCAB); }
+    else if (id === "defs") { p = S.defs.best / U.definitions.length; label = FR(S.defs.best, U.definitions.length); }
+    else if (id === "colloc") { var c = count(S.colloc); p = c / U.collocations.length; label = FR(c, U.collocations.length); }
+    else if (id === "syn") { var s = S.syn.best + S.ant.best; p = s / (U.synonyms.length * 2); label = FR(s, U.synonyms.length * 2); }
+    else if (id === "affix") { var a = count(S.affix); p = a / U.affixQuiz.length; label = FR(a, U.affixQuiz.length); }
+    else if (id === "verbs") { var v = count(S.verbs.mastered); p = v / U.verbsIrregular.length; label = FR(v, U.verbsIrregular.length); }
+    else if (id === "expr") { var q = count(S.prep); p = q / U.prepQuiz.length; label = FR(q, U.prepQuiz.length); }
     else if (id === "reading") { p = 1; label = "اقرأ"; }
-    else if (id === "exercise") { var e = Object.keys(S.exercise.answers || {}).length; p = e / U.exercise.length; label = e + " / " + U.exercise.length; }
-    else if (id === "final") { p = S.final.done ? 1 : 0; label = S.final.done ? S.final.score + " / " + U.final.length : "—"; }
-    else if (id === "review") { var rv = count(S.review && S.review.mastered); p = rv / TOTAL_VOCAB; label = rv + " / " + TOTAL_VOCAB; }
+    else if (id === "exercise") { var e = Object.keys(S.exercise.answers || {}).length; p = e / U.exercise.length; label = FR(e, U.exercise.length); }
+    else if (id === "final") { p = S.final.done ? 1 : 0; label = S.final.done ? FR(S.final.score, U.final.length) : "—"; }
+    else if (id === "review") { var rv = count(S.review && S.review.mastered); p = rv / TOTAL_VOCAB; label = FR(rv, TOTAL_VOCAB); }
     else if (id === "progress") { p = 1; label = "—"; }
     if (p > 1) p = 1;
     return { p: p, label: label, done: p >= 1 };
@@ -413,7 +416,7 @@
 
     host.innerHTML =
       '<div class="match-status">' +
-      '<span class="mstat">اتقابلوا: <b class="mm">0</b> / <b>' + items.length + "</b></span>" +
+      '<span class="mstat">اتقابلوا: <span dir="ltr"><b class="mm">0</b> / <b>' + items.length + "</b></span></span>" +
       '<div class="mbar"><i></i></div>' +
       '<span class="mstat" style="color:var(--bad)">أخطاء: <b class="mk">0</b></span>' +
       "</div>" +
@@ -541,7 +544,7 @@
           ar.textContent = c.ar + " · " + c.nounAr;
           card.appendChild(h('<span class="pill g">تم</span>'));
           if (count(S.colloc) === U.collocations.length) {
-            toast("خلصت كل المتلازمات! " + U.collocations.length + " / " + U.collocations.length);
+            toast("خلصت كل المتلازمات! " + FR(U.collocations.length, U.collocations.length));
           }
         } else {
           card.classList.add("bad");
@@ -959,7 +962,7 @@
       '<p class="hint">10 أسئلة على كل حاجة في الوحدة. جاوب كل الأسئلة ثم اضغط <b>صحّح الاختبار</b>. لو جبت 7 من 10 أو أكتر، الشهادة بتتفتح باسمك.</p>' +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 14px">' +
       '<span class="pill y" style="font-size:.82rem">الوقت: <b class="en" id="finalClock" style="margin:0 4px">10:00</b></span>' +
-      '<span class="pill b" style="font-size:.82rem">أفضل نتيجة: <b class="en" style="margin:0 4px">' + ((S.final && S.final.score) || 0) + " / " + U.final.length + "</b></span>" +
+      '<span class="pill b" style="font-size:.82rem">أفضل نتيجة: <b class="en" style="margin:0 4px">' + FR((S.final && S.final.score) || 0, U.final.length) + "</b></span>" +
       '<button class="btn btn-light btn-sm" id="wsPrint2" style="margin-inline-start:auto">' + ICON.print + " ورقة عمل</button>" +
       "</div>" +
       '<div id="finalHost" class="mcq"></div>' +
@@ -1069,8 +1072,8 @@
         '<div class="desc">أتمّ دراسة مفردات وتعبيرات وقواعد الوحدة الأولى بنجاح، واجتاز الاختبار النهائي.</div>' +
         '<div class="stars-big">' + starsHTML(stars) + "</div>" +
         '<div class="metrics">' +
-        '<div class="metric"><b class="en">' + (S.final.score || 0) + " / " + U.final.length + "</b><span>الاختبار النهائي</span></div>" +
-        '<div class="metric"><b class="en">' + count(S.vocab) + " / " + TOTAL_VOCAB + "</b><span>كلمات أتقنها</span></div>" +
+        '<div class="metric"><b class="en">' + FR(S.final.score || 0, U.final.length) + "</b><span>الاختبار النهائي</span></div>" +
+        '<div class="metric"><b class="en">' + FR(count(S.vocab), TOTAL_VOCAB) + "</b><span>كلمات أتقنها</span></div>" +
         '<div class="metric"><b class="en">' + Math.round(overall() * 100) + "%</b><span>إنجاز الوحدة</span></div>" +
         "</div>" +
         '<div class="sign">' +
