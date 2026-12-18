@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مؤمن · إنجليزي أولى إعدادي — الوحدة 3 · An Egyptian Hero</title>
+<meta name="description" content="موقع تفاعلي لمذاكرة اللغة الإنجليزية — الصف الأول الإعدادي، الوحدة الثالثة، الدرسان 1 و2: بطل مصري، الأبطال والقدوة. مفردات بالنطق، فلاش كاردز، إملاء، سوابق ولواحق، أفعال شاذة، تعبيرات وحروف جر، مرادفات وأضداد، وتمارين بنمط الامتحان مع شرح فوري.">
+<meta name="theme-color" content="#0E1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232F6BFF'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0D1526; --ink-2:#33405C; --muted:#6B7891; --line:#E4E8F0;
+  --paper:#F5F7FB; --card:#FFFFFF; --brand:#2F6BFF; --brand-2:#1B3CC4;
+  --brand-soft:#EAF0FF; --good:#0FA97B; --good-soft:#E6F8F1;
+  --bad:#E5484D; --bad-soft:#FDECEC; --gold:#F5B224; --gold-soft:#FFF6E0;
+  --navy:#0E1424; --r:16px; --r-lg:22px;
+  --sh-1:0 1px 2px rgba(13,21,38,.05),0 4px 14px rgba(13,21,38,.05);
+  --sh-2:0 2px 6px rgba(13,21,38,.06),0 14px 40px rgba(13,21,38,.09);
+  --ff-ar:"Cairo","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+  --ff-en:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--ff-ar);color:var(--ink);line-height:1.65;font-size:16.5px;
+  background:
+    radial-gradient(1100px 460px at 100% -8%,#EAF0FF 0,rgba(234,240,255,0) 62%),
+    radial-gradient(900px 420px at -10% 0,#FFF3DC 0,rgba(255,243,220,0) 58%),
+    var(--paper);
+  background-attachment:fixed;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:-.2px}
+p{margin:0}
+button{font-family:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid rgba(47,107,255,.5);outline-offset:2px;border-radius:8px}
+.skip{position:absolute;inset-inline-start:-999px;top:0;background:#fff;padding:10px 16px;z-index:99}
+.skip:focus{inset-inline-start:0}
+.en{direction:ltr;unicode-bidi:isolate;font-family:var(--ff-en)}
+
+/* ---------- topbar ---------- */
+.topbar{position:sticky;top:0;z-index:40;background:linear-gradient(180deg,#101A31,#0E1424);color:#fff;box-shadow:0 6px 22px rgba(13,21,38,.18)}
+.topbar-in{max-width:1040px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;min-width:0}
+.brand-mark{width:34px;height:34px;flex:0 0 34px;display:block}
+.brand-txt{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-txt b{font-size:15px}
+.brand-txt small{font-size:11.5px;color:#9FB0D4;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar-right{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.prog{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.08);padding:5px 9px;border-radius:999px}
+.prog-bar{width:74px;height:6px;background:rgba(255,255,255,.16);border-radius:99px;overflow:hidden}
+.prog-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#5E93FF,#9BD0FF);border-radius:99px;transition:width .35s ease}
+.prog-txt{font-size:11.5px;font-weight:700;color:#C9D8FF;min-width:32px;text-align:center}
+.unit-switch{display:flex;gap:4px;background:rgba(255,255,255,.09);padding:3px;border-radius:999px}
+.us-item{font-size:12.5px;font-weight:700;color:#B9C7E6;text-decoration:none;padding:5px 11px;border-radius:999px;white-space:nowrap;transition:.18s}
+.us-item:hover{color:#fff;background:rgba(255,255,255,.08)}
+.us-item[aria-current="page"]{background:#fff;color:#12203C;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+/* ---------- tabs ---------- */
+.tabs{position:sticky;top:56px;z-index:30;background:rgba(245,247,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs-in{max-width:1040px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:9px 12px;scrollbar-width:none}
+.tabs-in::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:13.5px;font-weight:700;padding:7px 13px;border-radius:999px;cursor:pointer;transition:.18s;white-space:nowrap}
+.tab:hover{border-color:#C9D6F5}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 16px rgba(14,20,36,.22)}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1040px;margin:0 auto;padding:16px 14px 70px}
+.panel{display:none;animation:fade .25s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.head{margin:4px 0 14px}
+.head .kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--brand);background:var(--brand-soft);padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.head h2{font-size:23px}
+.head p{color:var(--muted);font-size:14.5px;margin-top:6px;max-width:70ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;box-shadow:var(--sh-1);margin-bottom:14px}
+.card h3{font-size:17px;margin-bottom:8px}
+.card .sub{color:var(--muted);font-size:13.5px;margin-bottom:10px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:720px){.g2,.g3{grid-template-columns:1fr}}
+.note{background:var(--gold-soft);border:1px solid #F4E1B4;border-radius:var(--r);padding:12px 14px;font-size:14.5px}
+.note b{color:#8A5A00}
+.tip{background:var(--brand-soft);border:1px solid #D3E0FF;border-radius:var(--r);padding:12px 14px;font-size:14.5px}
+ul.clean{margin:8px 0 0;padding-inline-start:20px;font-size:14.5px;color:var(--ink-2)}
+ul.clean li{margin-bottom:5px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:14.5px;font-weight:700;padding:10px 16px;border-radius:12px;cursor:pointer;transition:.16s;text-decoration:none}
+.btn:hover{border-color:#C9D6F5;transform:translateY(-1px)}
+.btn:active{transform:none}
+.btn.primary{background:linear-gradient(180deg,#3B7BFF,#1B3CC4);border-color:transparent;color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28)}
+.btn.ghost{background:transparent}
+.btn.sm{padding:6px 11px;font-size:13px;border-radius:10px}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+/* ---------- vocab ---------- */
+.vocab-grid{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.vocab-grid{grid-template-columns:1fr}}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 13px;box-shadow:var(--sh-1)}
+.vcard-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vcard .w{font-family:var(--ff-en);font-size:19px;font-weight:800;letter-spacing:-.2px}
+.vcard .pos{font-size:11.5px;font-weight:700;color:#5B6B8C;background:#F0F3FA;border-radius:7px;padding:1px 7px;font-family:var(--ff-en)}
+.vcard .say{margin-inline-start:auto;border:1px solid var(--line);background:#F7F9FE;border-radius:9px;width:32px;height:30px;display:grid;place-items:center;cursor:pointer;color:var(--brand)}
+.vcard .say:hover{background:var(--brand-soft)}
+.vcard .def{font-size:14px;color:var(--ink-2);margin-top:6px;direction:ltr;text-align:left;font-family:var(--ff-en)}
+.vcard .ex{font-size:13.5px;color:#3E4C6B;margin-top:6px;direction:ltr;text-align:left;font-family:var(--ff-en);background:#F8FAFF;border-radius:9px;padding:7px 9px;border:1px dashed #DCE5F8}
+.vcard .ar{font-size:13.5px;color:var(--good);font-weight:700;margin-top:6px}
+.searchbar{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.searchbar input{flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:15px;font-family:inherit;background:#fff}
+.searchbar input:focus{border-color:#9DB8F5;outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.12)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;color:var(--ink-2);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table.tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+table.tbl th,table.tbl td{padding:9px 11px;text-align:start;border-bottom:1px solid #EDF0F6;vertical-align:top}
+table.tbl thead th{background:#F5F8FF;font-size:12.5px;color:#4A5A7C;font-weight:800;white-space:nowrap}
+table.tbl tbody tr:last-child td{border-bottom:0}
+table.tbl td.en-cell{direction:ltr;text-align:left;font-family:var(--ff-en);font-weight:700}
+table.tbl .ar-cell{color:var(--good);font-weight:600}
+
+/* ---------- flashcards ---------- */
+.fc-stage{display:flex;flex-direction:column;align-items:center;gap:12px}
+.flash{width:100%;max-width:460px;height:250px;perspective:1200px;cursor:pointer;border:0;background:none;padding:0}
+.flash-in{position:relative;width:100%;height:100%;transition:transform .5s cubic-bezier(.4,.1,.2,1);transform-style:preserve-3d}
+.flash.flipped .flash-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--r-lg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center;box-shadow:var(--sh-2);border:1px solid var(--line)}
+.face.front{background:linear-gradient(180deg,#FFFFFF,#F4F8FF)}
+.face.back{background:linear-gradient(180deg,#101A31,#0E1424);color:#fff;transform:rotateY(180deg);border-color:#1E2A47}
+.face .fw{font-family:var(--ff-en);font-size:34px;font-weight:800;letter-spacing:-.5px}
+.face .fpos{font-size:12px;color:var(--muted);font-family:var(--ff-en);font-weight:700}
+.face .fdef{font-family:var(--ff-en);direction:ltr;font-size:16px;color:#DCE6FF;line-height:1.45}
+.face .far{color:#8FF0C9;font-weight:800;font-size:17px}
+.face .fex{font-family:var(--ff-en);direction:ltr;font-size:13px;color:#9FB0D4;margin-top:4px}
+.face .hint{position:absolute;bottom:12px;font-size:11.5px;color:var(--muted);opacity:.9}
+.face.back .hint{color:#7F90B4}
+.fc-meta{font-size:13px;color:var(--muted);font-weight:700;direction:ltr}
+.fc-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.pill-ok{background:var(--good-soft);color:#0A7C59;border:1px solid #B9EBD9}
+.pill-no{background:var(--bad-soft);color:#B4292E;border:1px solid #F6C9CA}
+
+/* ---------- dictation ---------- */
+.dict-box{max-width:560px;margin:0 auto}
+.dict-input{width:100%;border:2px solid var(--line);border-radius:14px;padding:14px;font-size:22px;font-family:var(--ff-en);text-align:center;letter-spacing:.5px;direction:ltr}
+.dict-input:focus{outline:none;border-color:#9DB8F5;box-shadow:0 0 0 4px rgba(47,107,255,.12)}
+.dict-input.ok{border-color:#57CFA5;background:#F2FDF8}
+.dict-input.no{border-color:#F09193;background:#FFF5F5}
+.letters{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin-top:10px;direction:ltr}
+.letters span{width:26px;height:32px;display:grid;place-items:center;border-radius:7px;font-family:var(--ff-en);font-weight:800;font-size:16px;background:#EEF2FA;color:#41506E}
+.letters span.good{background:var(--good-soft);color:#0A7C59}
+.letters span.bad{background:var(--bad-soft);color:#B4292E}
+.letters span.miss{background:#F3F4F8;color:#9AA6BF}
+.score-big{font-size:40px;font-weight:800;font-family:var(--ff-en);line-height:1;direction:ltr}
+
+/* ---------- exercises ---------- */
+.q{border:1px solid var(--line);border-radius:var(--r);padding:13px;margin-bottom:11px;background:#fff;box-shadow:var(--sh-1)}
+.q.done-good{border-color:#B9EBD9;background:#FAFFFD}
+.q.done-bad{border-color:#F6C9CA;background:#FFFBFB}
+.q-top{display:flex;gap:8px;align-items:flex-start;margin-bottom:9px}
+.q-num{flex:0 0 26px;height:26px;border-radius:8px;background:#EFF3FC;color:#4A5A7C;font-size:12.5px;font-weight:800;display:grid;place-items:center;font-family:var(--ff-en)}
+.q-text{font-size:15.5px;font-weight:700;line-height:1.5}
+.q-text .en{font-weight:700}
+.opts{display:grid;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:9px 11px;cursor:pointer;font-size:14.5px;text-align:start;transition:.14s;font-family:var(--ff-en);direction:ltr}
+.opt:hover{border-color:#BFD1F8;background:#F8FAFF}
+.opt .k{flex:0 0 22px;height:22px;border-radius:6px;background:#F0F3FA;color:#5B6B8C;font-size:11.5px;font-weight:800;display:grid;place-items:center}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.opt.sel .k{background:var(--brand);color:#fff}
+.opt.correct{border-color:#57CFA5;background:var(--good-soft)}
+.opt.correct .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:#F09193;background:var(--bad-soft)}
+.opt.wrong .k{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.explain{margin-top:9px;font-size:14px;border-radius:10px;padding:9px 11px;background:#F4F7FE;border:1px solid #E1E9F9;color:#2C3A57}
+.explain.ok{background:var(--good-soft);border-color:#B9EBD9;color:#0A6A4C}
+.explain.no{background:var(--bad-soft);border-color:#F6C9CA;color:#9C2A2F}
+.explain b{font-weight:800;unicode-bidi:isolate}
+.pairs{display:grid;gap:8px}
+.pair-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+@media(max-width:560px){.pair-row{grid-template-columns:1fr}}
+.pair-row .left{font-family:var(--ff-en);font-weight:800;font-size:15px;direction:ltr;background:#F5F8FF;border-radius:10px;padding:9px 11px}
+.pair-row select{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;font-family:var(--ff-en);font-size:14px;background:#fff}
+.pair-row select.ok{border-color:#57CFA5;background:#F2FDF8}
+.pair-row select.no{border-color:#F09193;background:#FFF5F5}
+.tokens{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px;direction:ltr}
+.token{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:7px 11px;font-family:var(--ff-en);font-size:14.5px;font-weight:700;cursor:pointer}
+.token:hover{border-color:#BFD1F8;background:#F8FAFF}
+.build{min-height:46px;border:2px dashed #D7E0F3;border-radius:12px;padding:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;direction:ltr;background:#FAFCFF}
+.build .token{background:var(--brand-soft);border-color:#C6D8FF}
+.build .empty{color:#9AA6BF;font-size:13.5px;font-family:var(--ff-ar)}
+textarea.write{width:100%;min-height:76px;border:1.5px solid var(--line);border-radius:12px;padding:11px;font-family:var(--ff-en);font-size:15.5px;direction:ltr;resize:vertical}
+textarea.write:focus{outline:none;border-color:#9DB8F5;box-shadow:0 0 0 4px rgba(47,107,255,.12)}
+.model{font-family:var(--ff-en);direction:ltr;font-size:14.5px;background:#F5F8FF;border:1px dashed #C9D8F5;border-radius:10px;padding:9px 11px;margin-top:8px}
+.result-card{text-align:center;padding:22px}
+.ring{width:132px;height:132px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--good) calc(var(--p)*1%),#EDF1F8 0);position:relative}
+.ring::after{content:"";position:absolute;inset:11px;background:#fff;border-radius:50%}
+.ring b{position:relative;z-index:1;font-size:31px;font-family:var(--ff-en);font-weight:800;direction:ltr}
+.section-done{background:var(--good-soft);border:1px solid #B9EBD9;color:#0A6A4C;border-radius:12px;padding:9px 12px;font-size:14px;font-weight:700;display:none}
+.section-done.show{display:block}
+.mini{font-size:12.5px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer.foot{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.foot b{font-size:14px}
+.foot .mini{max-width:46ch}
+@media(max-width:520px){
+  body{font-size:16px}
+  .head h2{font-size:20px}
+  .tabs{top:52px}
+  .brand-txt small{max-width:150px}
+  .prog-bar{width:52px}
+  .face .fw{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#g1)" stroke="rgba(255,255,255,.18)"/>
+          <path d="M13 27.5 18.6 12h3.1l5.6 15.5h-3.3l-1-3.1h-5.8l-1 3.1H13Zm4.9-5.7h4.2l-2.1-6.4-2.1 6.4Z" fill="#fff"/>
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#3B7BFF"/><stop offset="1" stop-color="#1B3CC4"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span class="brand-txt">
+        <b>مؤمن · إنجليزي</b>
+        <small>أولى إعدادي · الوحدة 3</small>
+      </span>
+    </a>
+    <nav class="unit-switch" aria-label="اختيار الوحدة">
+      <a class="us-item" href="./index.html">الوحدة 1</a>
+      <a class="us-item" href="./unit3.html" aria-current="page">الوحدة 3</a>
+    </nav>
+    <div class="topbar-right">
+      <div class="prog" title="نسبة الإنجاز">
+        <div class="prog-bar"><i id="progBar"></i></div>
+        <span id="progTxt" class="prog-txt">0%</span>
+      </div>
+      <button class="btn sm" id="resetBtn" type="button" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff" title="ابدأ من جديد">تصفير</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="أقسام الوحدة">
+  <div class="tabs-in" id="tabs" role="tablist">
+    <button class="tab" role="tab" data-panel="p-overview" aria-selected="true">نظرة عامة</button>
+    <button class="tab" role="tab" data-panel="p-vocab" aria-selected="false">المفردات</button>
+    <button class="tab" role="tab" data-panel="p-suffix" aria-selected="false">السوابق واللواحق</button>
+    <button class="tab" role="tab" data-panel="p-irregular" aria-selected="false">أفعال شاذة</button>
+    <button class="tab" role="tab" data-panel="p-expr" aria-selected="false">تعبيرات وحروف جر</button>
+    <button class="tab" role="tab" data-panel="p-syn" aria-selected="false">مرادفات ومتلازمات</button>
+    <button class="tab" role="tab" data-panel="p-rewind" aria-selected="false">Rewind</button>
+    <button class="tab" role="tab" data-panel="p-flash" aria-selected="false">فلاش كاردز</button>
+    <button class="tab" role="tab" data-panel="p-dict" aria-selected="false">إملاء</button>
+    <button class="tab" role="tab" data-panel="p-ex" aria-selected="false">تمارين</button>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <!-- ================= نظرة عامة ================= -->
+  <section class="panel active" id="p-overview" role="tabpanel" aria-labelledby="tab-overview">
+    <div class="head">
+      <span class="kicker">UNIT 3 · LESSONS 1 &amp; 2</span>
+      <h2>An Egyptian Hero — الأبطال والقدوة</h2>
+      <p>الوحدة دي بتعلّمك تتكلم عن <b>البطل</b> و<b>القدوة</b>: مين هو البطل، إيه صفاته، وإزاي الناس بتـتأثر بيه. هنفهم الأول، نحفظ بالمفردات والفلاش كاردز، وبعدين نطبّق بتمارين زي الامتحان.</p>
+    </div>
+
+    <div class="card">
+      <h3>الفكرة العامة في 4 سطور</h3>
+      <ul class="clean">
+        <li><b>البطل</b> مش لازم يكون في فيلم؛ ممكن يكون عالم أو جندي أو مدرّس بيعمل حاجات عظيمة للناس <span class="en">(a person who does great things for others)</span>.</li>
+        <li><b>القدوة</b> هو شخص بنحبه ونحترمه ونحاول نبقى زيه <span class="en">(someone you admire and try to be like)</span>.</li>
+        <li>البطل بيكمل حتى لو تعب: ده معنى <span class="en">determined</span> — <b>مصمم ومش بيسيب حاجة بسهولة</b>.</li>
+        <li>النجاح اللي بيوصل له اسمه <span class="en">achievement</span> (إنجاز)، والناس بتفتخر بيه وبتـ<span class="en">respect</span> (تحترم) اللي عمله.</li>
+      </ul>
+    </div>
+
+    <div class="grid g2">
+      <div class="card">
+        <h3>الدرس الأول: بطل من العلم</h3>
+        <p class="sub">كلمات الدرس بتحكي عن عالِم مصري استخدم علمه لخدمة الناس.</p>
+        <ul class="clean">
+          <li>اشتغل في <span class="en">physics</span> (الفيزياء) ودرس <span class="en">atomic radiation</span> (الإشعاع الذري).</li>
+          <li>حلم إن الإشعاع يساعد في <span class="en">cancer treatment</span> (علاج السرطان).</li>
+          <li>كان عنده <span class="en">knowledge</span> (علم) و<span class="en">qualities</span> (صفات) حلوة، و<span class="en">discoveries</span> (اكتشافات) و<span class="en">inventions</span> (اختراعات) خدمت الناس.</li>
+          <li>كان <span class="en">the moving spirit</span> (الروح المحركة) لفريقه، و<span class="en">sadly</span> (للأسف) مات في <span class="en">accident</span> (حادث).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>الدرس الثاني: الأبطال والقدوة</h3>
+        <p class="sub">كلمات عن الجيش والشجاعة والقدوة.</p>
+        <ul class="clean">
+          <li><span class="en">The Egyptian army</span> (الجيش المصري) و<span class="en">soldiers</span> (جنود) بيدافعوا عن البلد: <span class="en">defend</span> (يدافع).</li>
+          <li>الجندي الشجاع بيعمل حاجات <span class="en">bravely</span> (بشجاعة) وعنده <span class="en">courage</span> (شجاعة).</li>
+          <li>الناس بتحترمه <span class="en">(respect)</span> وبتـ<span class="en">admire</span> (تُعجب بـ) اللي بيعمله، وده بيـ<span class="en">inspire</span> (يُلهم) وبيـ<span class="en">motivate</span> (يحفّز) غيره.</li>
+          <li>لما حد بيكبر <span class="en">(grow up)</span> بيفضل فاكره وبيبقى <span class="en">a symbol of</span> (رمز لـ) الشجاعة.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note"><b>خطة المذاكرة:</b> اقرأ القسم ده → افتح <b>المفردات</b> واسمع كل كلمة → ذاكر <b>الفلاش كاردز</b> → اختبر نفسك في <b>الإملاء</b> → وبعدين <b>التمارين</b>. التمارين بتصحّح نفسها وبتشرحلك كل غلط.</div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>كلمات الدرس الأساسية (بنظرة سريعة)</h3>
+      <p class="sub">دول أهم الكلمات اللي هتتكرر في كل حاجة جاية. اضغط على أي كلمة تسمع نطقها.</p>
+      <div id="quickWords" class="chips"></div>
+      <div class="btn-row">
+        <button class="btn primary" type="button" data-goto="p-vocab">افتح المفردات كاملة</button>
+        <button class="btn" type="button" data-goto="p-flash">ابدأ الفلاش كاردز</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= المفردات ================= -->
+  <section class="panel" id="p-vocab" role="tabpanel">
+    <div class="head">
+      <span class="kicker">VOCABULARY</span>
+      <h2>المفردات — كلمة كلمة</h2>
+      <p>كل كلمة مع نوعها (اسم/فعل/صفة)، معناها بالإنجليزي، جملة مثال، والمعنى بالعربي للكلمات الصعبة. دوس على 🔊 تسمع النطق.</p>
+    </div>
+    <div class="searchbar">
+      <input id="vocabSearch" type="search" placeholder="دوّر على كلمة… (اكتب عربي أو إنجليزي)" aria-label="بحث في المفردات">
+      <button class="btn sm" id="slowToggle" type="button" aria-pressed="false">نطق بطيء</button>
+    </div>
+    <div class="chips" id="vocabChips"></div>
+    <div class="vocab-grid" id="vocabGrid"></div>
+    <p class="mini" id="vocabCount" style="margin-top:10px"></p>
+  </section>
+
+  <!-- ================= السوابق واللواحق ================= -->
+  <section class="panel" id="p-suffix" role="tabpanel">
+    <div class="head">
+      <span class="kicker">PREFIXES &amp; SUFFIXES</span>
+      <h2>السوابق واللواحق — إزاي الكلمة بتغيّر نوعها</h2>
+      <p>لاحقة <span class="en">(suffix)</span> بتتضاف على آخر الكلمة وبتغيّر نوعها: فعل يبقى اسم، أو اسم يبقى صفة. القاعدة دي بتجيب لك درجات في الامتحان.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>اللاحقة</th><th>الوظيفة</th><th>الكلمة</th><th>بعد اللاحقة</th><th>المعنى</th></tr></thead>
+        <tbody id="suffixBody"></tbody>
+      </table>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>القاعدة ببساطة</h3>
+      <div class="grid g2">
+        <div class="tip"><b>-ment</b> و <b>-ness</b> بيعملوا <b>اسم</b>:<br><span class="en">treat → treatment</span> (علاج) · <span class="en">achieve → achievement</span> (إنجاز) · <span class="en">kind → kindness</span> (لطف)</div>
+        <div class="tip"><b>-ic</b> و <b>-al</b> و <b>-ous</b> بيعملوا <b>صفة</b>:<br><span class="en">atom → atomic</span> (ذري) · <span class="en">nature → natural</span> (طبيعي) · <span class="en">courage → courageous</span> (شجاع)</div>
+      </div>
+      <div class="note" style="margin-top:12px"><b>خد بالك:</b> ساعات الحرف الأخير بيتغير: <span class="en">nature → natural</span> (شلنا الـ e) · <span class="en">courage → courageous</span> (شلنا الـ e وضفنا ous).</div>
+    </div>
+    <div class="card">
+      <h3>تدرّب: الكلمة صح إزاي؟</h3>
+      <p class="sub">اختار الكلمة الصح اللي نوعها مناسب للجملة.</p>
+      <div id="suffixPractice"></div>
+      <div class="btn-row"><button class="btn primary" type="button" id="suffixCheck">صحّح</button><button class="btn ghost" type="button" id="suffixReset">من جديد</button></div>
+      <div class="section-done" id="suffixDone" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <!-- ================= الأفعال الشاذة ================= -->
+  <section class="panel" id="p-irregular" role="tabpanel">
+    <div class="head">
+      <span class="kicker">IRREGULAR VERBS</span>
+      <h2>الأفعال الشاذة — Present / Past / P.P.</h2>
+      <p>الأفعال دي مش بتاخد <span class="en">-ed</span>. لازم تحفظها بالشكل التلاتة: المضارع، الماضي، التصريف التالت.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>Present (المضارع)</th><th>Past (الماضي)</th><th>P.P. (التصريف التالت)</th><th>المعنى</th></tr></thead>
+        <tbody id="irregularBody"></tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:14px"><b>ملاحظة:</b> الثلاثة اللي في الكتاب <span class="en">(teach / spend / fight)</span> كلهم بياخدوا نفس الشكل في الماضي والتصريف التالت — يعني الماضي = P.P. سهّلت عليك.</div>
+    <div class="card" style="margin-top:14px">
+      <h3>تدرّب: اكتب التصريف</h3>
+      <p class="sub">اكتب الماضي أو التصريف التالت للفعل اللي قدامك.</p>
+      <div id="irregularPractice"></div>
+      <div class="btn-row"><button class="btn primary" type="button" id="irrCheck">صحّح</button><button class="btn ghost" type="button" id="irrReset">من جديد</button></div>
+      <div class="section-done" id="irrDone" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <!-- ================= التعبيرات وحروف الجر ================= -->
+  <section class="panel" id="p-expr" role="tabpanel">
+    <div class="head">
+      <span class="kicker">EXPRESSIONS &amp; PREPOSITIONS</span>
+      <h2>التعبيرات المهمة وحروف الجر</h2>
+      <p>دي تعبيرات جاهزة بتتكرر كتير. احفظها كوحدة واحدة، مش كلمة كلمة.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>التعبير</th><th>المعنى</th><th>مثال</th></tr></thead>
+        <tbody id="exprBody"></tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3>die in / die of / die out — الفرق في سطر</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>التعبير</th><th>بيقول إيه</th><th>مثال</th></tr></thead>
+          <tbody>
+            <tr><td class="en-cell">die in</td><td>مكان أو سنة الوفاة</td><td class="en-cell">My grandfather died in Cairo in 2004.</td></tr>
+            <tr><td class="en-cell">die of</td><td>سبب الوفاة (مرض)</td><td class="en-cell">A lot of people die of cancer every year.</td></tr>
+            <tr><td class="en-cell">die out</td><td>ينقرض / يختفي تمامًا</td><td class="en-cell">Dinosaurs died out thousands of years ago.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:12px"><b>الخلاصة:</b> <span class="en">in</span> = مكان/زمان · <span class="en">of</span> = سبب (مرض) · <span class="en">out</span> = انقرض خلاص.</div>
+    </div>
+
+    <div class="card">
+      <h3>تدرّب: اختار حرف الجر أو التعبير الصح</h3>
+      <div id="prepPractice"></div>
+      <div class="btn-row"><button class="btn primary" type="button" id="prepCheck">صحّح</button><button class="btn ghost" type="button" id="prepReset">من جديد</button></div>
+      <div class="section-done" id="prepDone" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <!-- ================= المرادفات والأضداد ================= -->
+  <section class="panel" id="p-syn" role="tabpanel">
+    <div class="head">
+      <span class="kicker">SYNONYMS, ANTONYMS &amp; COLLOCATIONS</span>
+      <h2>المرادفات والأضداد والمتلازمات</h2>
+      <p>المرادف <span class="en">(synonym)</span> = نفس المعنى. الضد <span class="en">(antonym)</span> = العكس. المتلازمة <span class="en">(collocation)</span> = كلمات بتيجي مع بعض دايمًا.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>الكلمة</th><th>Synonym (مرادف)</th><th>Antonym (ضد)</th><th>المعنى</th></tr></thead>
+        <tbody id="synBody"></tbody>
+      </table>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>Collocations — كلمات بتيجي مع بعض</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>الفعل</th><th>بيجي معاه</th><th>مثال</th></tr></thead>
+          <tbody id="collBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3>تدرّب: مرادف ولا ضد؟</h3>
+      <div id="synPractice"></div>
+      <div class="btn-row"><button class="btn primary" type="button" id="synCheck">صحّح</button><button class="btn ghost" type="button" id="synReset">من جديد</button></div>
+      <div class="section-done" id="synDone" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <!-- ================= Rewind ================= -->
+  <section class="panel" id="p-rewind" role="tabpanel">
+    <div class="head">
+      <span class="kicker">REWIND</span>
+      <h2>Rewind — مفردات الوحدات اللي فاتت</h2>
+      <p>دي قايمة مراجعة سريعة لكلمات من الوحدات السابقة. لو نسيتها، ذاكرها هنا قبل التمارين.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th>الكلمة</th><th>المعنى</th><th>نوعها</th><th>نطق</th></tr></thead>
+        <tbody id="rewindBody"></tbody>
+      </table>
+    </div>
+    <div class="btn-row"><button class="btn primary" type="button" data-goto="p-flash" id="rewindToFlash">ذاكرها فلاش كاردز</button></div>
+  </section>
+
+  <!-- ================= فلاش كاردز ================= -->
+  <section class="panel" id="p-flash" role="tabpanel">
+    <div class="head">
+      <span class="kicker">FLASHCARDS</span>
+      <h2>فلاش كاردز — احفظ بالنطق</h2>
+      <p>اقرأ الكلمة، اسأل نفسك معناها، وبعدين اقلب الكارت. لو مش عارفها دوس «راجعها» وهتفضل في قايمة المراجعة.</p>
+    </div>
+    <div class="chips" id="flashDeck">
+      <button class="chip" type="button" data-deck="core" aria-pressed="true">كلمات الدرس</button>
+      <button class="chip" type="button" data-deck="all" aria-pressed="false">كل كلمات الوحدة</button>
+      <button class="chip" type="button" data-deck="rewind" aria-pressed="false">Rewind</button>
+      <button class="chip" type="button" data-deck="missed" aria-pressed="false">اللي غلطت فيه</button>
+    </div>
+    <div class="fc-stage">
+      <div class="fc-meta" id="fcMeta">1 / 20</div>
+      <button class="flash" id="flash" type="button" aria-label="كارت — دوس للقلب">
+        <div class="flash-in">
+          <div class="face front">
+            <span class="fpos" id="fcPos">noun</span>
+            <span class="fw" id="fcWord">hero</span>
+            <span class="hint">دوس على الكارت تشوف المعنى</span>
+          </div>
+          <div class="face back">
+            <span class="fdef" id="fcDef">a person who does great things for others</span>
+            <span class="far" id="fcAr">بطل</span>
+            <span class="fex" id="fcEx">Mohammed Salah is my favourite hero.</span>
+            <span class="hint">دوس على الكارت يرجع</span>
+          </div>
+        </div>
+      </button>
+      <div class="fc-controls">
+        <button class="btn sm" type="button" id="fcSay">🔊 اسمع</button>
+        <button class="btn sm" type="button" id="fcFlip">اقلب الكارت</button>
+        <button class="btn sm pill-no" type="button" id="fcAgain">راجعها</button>
+        <button class="btn sm pill-ok" type="button" id="fcKnow">عارفها ✓</button>
+      </div>
+      <div class="fc-controls">
+        <button class="btn sm ghost" type="button" id="fcPrev">← السابق</button>
+        <button class="btn sm ghost" type="button" id="fcNext">التالي →</button>
+      </div>
+      <p class="mini" id="fcStats"></p>
+    </div>
+  </section>
+
+  <!-- ================= الإملاء ================= -->
+  <section class="panel" id="p-dict" role="tabpanel">
+    <div class="head">
+      <span class="kicker">SPELLING &amp; DICTATION</span>
+      <h2>إملاء — اسمع واكتب صح</h2>
+      <p>دوس «اسمع» واكتب الكلمة بالحروف. هتشوف غلطك حرف حرف، والكلمات اللي بتغلط فيها بتتحفظ في قايمة المراجعة.</p>
+    </div>
+    <div class="dict-box">
+      <div class="card" style="text-align:center">
+        <p class="mini" id="dictCounter">كلمة 1 من 12</p>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0">
+          <button class="btn primary" type="button" id="dictPlay">🔊 اسمع الكلمة</button>
+          <button class="btn" type="button" id="dictSlow">🐢 ببطء</button>
+        </div>
+        <input class="dict-input" id="dictInput" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="اكتب الكلمة هنا" aria-label="اكتب الكلمة">
+        <div class="letters" id="dictLetters" aria-hidden="true"></div>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn primary" type="button" id="dictCheck">تحقق</button>
+          <button class="btn ghost" type="button" id="dictShow">ورّيني الإجابة</button>
+          <button class="btn ghost" type="button" id="dictSkip">الكلمة اللي بعدها →</button>
+        </div>
+        <div class="explain" id="dictFeedback" style="display:none"></div>
+      </div>
+      <div class="card" style="text-align:center">
+        <p class="mini">نتيجتك في الجلسة</p>
+        <p class="score-big" id="dictScore">0 / 0</p>
+        <p class="mini" id="dictMissedList">لسه مفيش كلمات غلط</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= التمارين ================= -->
+  <section class="panel" id="p-ex" role="tabpanel">
+    <div class="head">
+      <span class="kicker">EXERCISES</span>
+      <h2>تمارين — طبّق اللي اتعلمته</h2>
+      <p>ست مجموعات بنمط امتحان أولى إعدادي: اختيار من متعدد، توصيل، أكمل، رتّب الكلمات، حرف الجر الصح، واكتب جملة. كل سؤال بيتصحح فورًا وبيشرح لك ليه.</p>
+    </div>
+
+    <div class="card">
+      <h3>1) اختيار من متعدد</h3>
+      <p class="sub">اقرأ الجملة واختار الإجابة الصح.</p>
+      <div id="ex-mcq"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="mcq">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="mcq">من جديد</button></div>
+      <div class="section-done" id="done-mcq" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card">
+      <h3>2) توصيل — وصل الكلمة بمعناها</h3>
+      <p class="sub">اختار المعنى الصح من القائمة.</p>
+      <div id="ex-match" class="pairs"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="match">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="match">من جديد</button></div>
+      <div class="section-done" id="done-match" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card">
+      <h3>3) أكمل الفراغ</h3>
+      <p class="sub">اكتب الكلمة الناقصة (حرف كبير/صغير مش مهم).</p>
+      <div id="ex-fill"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="fill">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="fill">من جديد</button></div>
+      <div class="section-done" id="done-fill" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card">
+      <h3>4) رتّب الكلمات</h3>
+      <p class="sub">دوس على الكلمات بالترتيب لتكوين جملة صحيحة.</p>
+      <div id="ex-order"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="order">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="order">من جديد</button></div>
+      <div class="section-done" id="done-order" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card">
+      <h3>5) اختار حرف الجر الصح</h3>
+      <p class="sub">die in / die of / die out وتعبيرات الوحدة.</p>
+      <div id="ex-prep"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="prep">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="prep">من جديد</button></div>
+      <div class="section-done" id="done-prep" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card">
+      <h3>6) اكتب جملة</h3>
+      <p class="sub">اكتب جملة كاملة فيها الكلمة المطلوبة. هنقولك لو استخدمت الكلمة صح، وهنوريك جملة نموذجية تقارن بيها.</p>
+      <div id="ex-write"></div>
+      <div class="btn-row"><button class="btn primary" type="button" data-check="write">صحّح المجموعة</button><button class="btn ghost" type="button" data-reset="write">من جديد</button></div>
+      <div class="section-done" id="done-write" style="margin-top:12px"></div>
+    </div>
+
+    <div class="card result-card" id="finalCard">
+      <h3>نتيجتك الكلية</h3>
+      <p class="mini">النتيجة دي بتتحدث كل ما تصحح مجموعة، وبتتحفظ على الجهاز.</p>
+      <div class="ring" id="finalRing" style="--p:0"><b id="finalPct">0%</b></div>
+      <p id="finalMsg" style="font-weight:700">لسه ما بدأتش التمارين</p>
+      <p class="mini" id="finalDetail"></p>
+      <div class="btn-row" style="justify-content:center">
+        <button class="btn" type="button" id="allReset">صفّر التمارين كلها</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <b>إعداد د. محمد حمدي</b>
+    <span class="mini">Created by Dr. Mohamed Hamdy · الصف الأول الإعدادي · الوحدة 3 · الدرسان 1 و2</span>
+  </footer>
+</main>
+
+<div class="sr" id="sr" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   بيانات الوحدة 3 — من كتاب أولى إعدادي، الدرسان 1 و2
+   ============================================================ */
+var VOCAB = [
+  /* كلمات الدرس الأساسية */
+  {w:"hero",pos:"noun",def:"a person who does great things for others",ex:"Mohammed Salah is my favourite hero.",ar:"بطل",g:"key"},
+  {w:"inspire",pos:"verb",def:"to make someone want to do something great",ex:"My teacher inspired me to study science.",ar:"يُلهم",g:"key"},
+  {w:"role model",pos:"noun",def:"someone you admire and try to be like",ex:"My father is my role model.",ar:"قدوة",g:"key"},
+  {w:"respect",pos:"verb / noun",def:"to feel admiration for someone",ex:"We respect our teachers.",ar:"يحترم / احترام",g:"key"},
+  {w:"admire",pos:"verb",def:"to like and respect someone very much",ex:"I admire my grandfather.",ar:"يُعجب بـ",g:"key"},
+  {w:"admiration",pos:"noun",def:"a feeling of great respect",ex:"He looked at the hero with admiration.",ar:"إعجاب",g:"key"},
+  {w:"determined",pos:"adjective",def:"not giving up easily",ex:"She was determined to finish the race.",ar:"مصمم / عازم",g:"key"},
+  {w:"determination",pos:"noun",def:"the strong will to keep trying",ex:"His determination helped him win.",ar:"إصرار",g:"key"},
+  {w:"achievement",pos:"noun",def:"success in reaching a goal",ex:"Building a new school is an amazing achievement.",ar:"إنجاز",g:"key"},
+  {w:"courage",pos:"noun",def:"the ability to be brave in a difficult situation",ex:"The soldier showed great courage.",ar:"شجاعة",g:"key"},
+  {w:"brave",pos:"adjective",def:"not afraid of danger",ex:"Ahmed is a brave soldier.",ar:"شجاع",g:"key"},
+  {w:"bravely",pos:"adverb",def:"in a brave way",ex:"The soldiers defended their country bravely.",ar:"بشجاعة",g:"key"},
+  {w:"kind",pos:"adjective",def:"friendly and caring",ex:"She is kind to her students.",ar:"طيب / عطوف",g:"key"},
+  {w:"obedient",pos:"adjective",def:"doing what you are told to do",ex:"An obedient student listens to his teacher.",ar:"مطيع",g:"key"},
+  {w:"motivate",pos:"verb",def:"to make someone want to work hard",ex:"Good marks motivate students to study more.",ar:"يُحفّز",g:"key"},
+  {w:"encourage",pos:"verb",def:"to give someone hope and support",ex:"My mother encouraged me to try again.",ar:"يُشجّع",g:"key"},
+  {w:"defend",pos:"verb",def:"to protect someone or something from danger",ex:"Soldiers defend their country.",ar:"يدافع",g:"key"},
+  {w:"soldier",pos:"noun",def:"a member of an army",ex:"The soldiers fought for their country.",ar:"جندي",g:"key"},
+  {w:"captain",pos:"noun",def:"the leader of a team or a group of soldiers",ex:"The captain led his team.",ar:"قائد / كابتن",g:"key"},
+  {w:"Egyptian army",pos:"noun",def:"the army of Egypt",ex:"The Egyptian army defends our country.",ar:"الجيش المصري",g:"key"},
+  /* الدرس الأول: بطل من العلم */
+  {w:"physics",pos:"noun",def:"the science of matter and energy",ex:"Physics is my favourite subject.",ar:"الفيزياء",g:"l1"},
+  {w:"scientist",pos:"noun",def:"a person who studies science",ex:"The scientist worked in a laboratory.",ar:"عالِم",g:"l1"},
+  {w:"knowledge",pos:"noun",def:"what you know from learning and reading",ex:"Reading gives you knowledge.",ar:"علم / معرفة",g:"l1"},
+  {w:"discoveries",pos:"noun",def:"new things that someone finds",ex:"Her discoveries helped many people.",ar:"اكتشافات",g:"l1"},
+  {w:"inventions",pos:"noun",def:"new things that people make",ex:"The telephone is a great invention.",ar:"اختراعات",g:"l1"},
+  {w:"qualities",pos:"noun",def:"the good or bad parts of someone's character",ex:"He has many good qualities.",ar:"صفات",g:"l1"},
+  {w:"community",pos:"noun",def:"the people who live in the same place",ex:"She helps her community.",ar:"المجتمع",g:"l1"},
+  {w:"symbol",pos:"noun",def:"a sign that stands for something",ex:"The flag is a symbol of our country.",ar:"رمز",g:"l1"},
+  {w:"continue",pos:"verb",def:"to keep going without stopping",ex:"They continued working after lunch.",ar:"يستمر",g:"l1"},
+  {w:"hope",pos:"verb / noun",def:"to want something good to happen",ex:"I hope you will succeed.",ar:"يأمل / أمل",g:"l1"},
+  {w:"wish",pos:"verb / noun",def:"to want something that is not easy to get",ex:"I wish to be a doctor.",ar:"يتمنى / أمنية",g:"l1"},
+  {w:"caring",pos:"adjective",def:"kind and helpful to other people",ex:"A caring teacher helps every student.",ar:"حنون / مهتم بالآخرين",g:"l1"},
+  {w:"sadly",pos:"adverb",def:"in a sad way; unfortunately",ex:"Sadly, the hero died young.",ar:"للأسف",g:"l1"},
+  {w:"accident",pos:"noun",def:"something bad that happens by chance",ex:"He had a car accident.",ar:"حادث",g:"l1"},
+  {w:"age",pos:"noun",def:"how old someone is",ex:"She started school at the age of six.",ar:"عُمر",g:"l1"},
+  {w:"atomic radiation",pos:"noun",def:"energy that comes from atoms",ex:"Atomic radiation can be used in medicine.",ar:"إشعاع ذري",g:"l1"},
+  {w:"cancer treatment",pos:"noun",def:"the medical care of cancer",ex:"Doctors use radiation in cancer treatment.",ar:"علاج السرطان",g:"l1"},
+  {w:"moving spirit",pos:"noun",def:"the person who makes something happen",ex:"She was the moving spirit of the team.",ar:"الروح المحركة",g:"l1"},
+  /* الدرس الثاني */
+  {w:"memories",pos:"noun",def:"things you remember from the past",ex:"I have happy memories of my holiday.",ar:"ذكريات",g:"l2"},
+  {w:"vacation",pos:"noun",def:"a holiday away from school or work",ex:"We go on vacation every summer.",ar:"عطلة",g:"l2"},
+  {w:"officer",pos:"noun",def:"a person with authority in the army or the police",ex:"The officer spoke to the soldiers.",ar:"ضابط",g:"l2"}
+];
+
+var REWIND = [
+  {w:"digital",ar:"رقمي",pos:"adjective"},
+  {w:"ebooks",ar:"كتب إلكترونية",pos:"noun"},
+  {w:"social media",ar:"وسائل التواصل الاجتماعي",pos:"noun"},
+  {w:"screen time",ar:"وقت استخدام الشاشة",pos:"noun"},
+  {w:"search",ar:"بحث / يبحث",pos:"verb / noun"},
+  {w:"auditory",ar:"سمعي",pos:"adjective"},
+  {w:"kinesthetic",ar:"حركي",pos:"adjective"},
+  {w:"visual",ar:"بصري",pos:"adjective"},
+  {w:"hands-on activities",ar:"أنشطة تطبيقية",pos:"noun"},
+  {w:"organize",ar:"ينظّم",pos:"verb"},
+  {w:"review",ar:"يراجع / مراجعة",pos:"verb / noun"},
+  {w:"hero",ar:"بطل",pos:"noun"},
+  {w:"inspire",ar:"يُلهم",pos:"verb"},
+  {w:"role model",ar:"قدوة",pos:"noun"},
+  {w:"respect",ar:"يحترم / احترام",pos:"verb / noun"},
+  {w:"determined",ar:"مصمم",pos:"adjective"}
+];
+
+var SUFFIX = [
+  {suf:"-ment",fn:"فعل → اسم",word:"treat",meaning:"يعالج",after:"treatment",afterAr:"علاج"},
+  {suf:"-ment",fn:"فعل → اسم",word:"achieve",meaning:"يحقق",after:"achievement",afterAr:"إنجاز"},
+  {suf:"-ness",fn:"صفة → اسم",word:"kind",meaning:"طيب",after:"kindness",afterAr:"لطف"},
+  {suf:"-ic",fn:"اسم → صفة",word:"atom",meaning:"ذرة",after:"atomic",afterAr:"ذري"},
+  {suf:"-al",fn:"اسم → صفة",word:"nature",meaning:"طبيعة",after:"natural",afterAr:"طبيعي"},
+  {suf:"-ous",fn:"اسم → صفة",word:"courage",meaning:"شجاعة",after:"courageous",afterAr:"شجاع"}
+];
+
+var IRREG = [
+  {p:"teach",pa:"taught",pp:"taught",ar:"يدرّس"},
+  {p:"spend",pa:"spent",pp:"spent",ar:"ينفق / يقضي وقت"},
+  {p:"fight",pa:"fought",pp:"fought",ar:"يحارب"},
+  {p:"think",pa:"thought",pp:"thought",ar:"يفكر"},
+  {p:"build",pa:"built",pp:"built",ar:"يبني"},
+  {p:"win",pa:"won",pp:"won",ar:"يفوز"},
+  {p:"lead",pa:"led",pp:"led",ar:"يقود"},
+  {p:"keep",pa:"kept",pp:"kept",ar:"يحفظ / يُبقي"},
+  {p:"become",pa:"became",pp:"become",ar:"يصبح"},
+  {p:"give",pa:"gave",pp:"given",ar:"يعطي"}
+];
+
+var EXPR = [
+  ["go on vacation","يذهب في عطلة","We go on vacation every summer."],
+  ["go on a trip","يذهب في رحلة","They went on a trip to Alexandria."],
+  ["keep going","يكمل / يستمر","Don't stop — keep going!"],
+  ["keep safe","يحافظ على الأمان","Soldiers keep our country safe."],
+  ["(be) known for","معروف بـ","Egypt is known for its long history."],
+  ["take care of","يعتني بـ","She takes care of her little brother."],
+  ["give up","يستسلم","Never give up, even when it is hard."],
+  ["around the world","حول العالم","People around the world admire him."],
+  ["move to","ينتقل إلى","My uncle moved to Cairo."],
+  ["grow up","يكبر / يتربى","I want to be a doctor when I grow up."],
+  ["a symbol of","رمز لـ","The flag is a symbol of our country."],
+  ["late for","متأخر عن","He was late for school."],
+  ["die in","مات في (مكان / سنة)","My grandfather died in Cairo in 2004."],
+  ["die of","مات بسبب (مرض)","A lot of people die of cancer every year."],
+  ["die out","ينقرض","Dinosaurs died out thousands of years ago."]
+];
+
+var SYN = [
+  ["brave","courageous","cowardly","شجاع"],
+  ["inspire","motivate / encourage","discourage","يُلهم"],
+  ["care for","look after","neglect","يعتني بـ"],
+  ["peace","harmony","war / conflict","سلام"],
+  ["cheap","inexpensive","expensive","رخيص"],
+  ["kind","caring","cruel","طيب"],
+  ["respect","admire","disrespect","يحترم"]
+];
+
+var COLL = [
+  ["get","a new job / a PhD","She got a PhD in physics."],
+  ["reach","a goal","He worked hard to reach his goal."],
+  ["share","ideas / knowledge","They share their ideas with the class."],
+  ["achieve","a goal / success","She achieved her goal at last."],
+  ["take","care of","Nurses take care of patients."]
+];
+</script>
+
+<script>
+/* ============================================================
+   التمارين — بنمط امتحان أولى إعدادي
+   ============================================================ */
+var EX = {
+  mcq:[
+    {q:"A person who does great things for others is a ...........",opts:["hero","soldier","captain","accident"],a:0,
+     why:"<b>hero</b> = بطل، والكتاب بيعرّفه: <span class=\"en\">a person who does great things for others</span>."},
+    {q:"My father is my ........... ; I want to be like him.",opts:["role model","vacation","accident","symbol"],a:0,
+     why:"<b>role model</b> = قدوة: <span class=\"en\">someone you admire and try to be like</span>."},
+    {q:"She was ........... to finish the race, so she never gave up.",opts:["determined","obedient","late","cheap"],a:0,
+     why:"<b>determined</b> = مصمم / <span class=\"en\">not giving up easily</span>. الجملة فيها <span class=\"en\">never gave up</span>، ودي علامة على التصميم."},
+    {q:"Building a new school in the village is an amazing ...........",opts:["achievement","admiration","knowledge","symbol"],a:0,
+     why:"<b>achievement</b> = إنجاز / <span class=\"en\">success in reaching a goal</span>. بناء مدرسة نجاح كبير، يعني إنجاز."},
+    {q:"The soldiers defended their country ...........",opts:["bravely","sadly","lately","hardly"],a:0,
+     why:"<b>bravely</b> = بشجاعة (ظرف من <span class=\"en\">brave</span>). الوصف هنا للطريقة اللي دافعوا بيها، فمحتاجين ظرف."},
+    {q:"We add the suffix \"-ous\" to \"courage\" to form the adjective ...........",opts:["courageous","courageously","encourage","courage"],a:0,
+     why:"<b>courage + ous = courageous</b> (شجاع) وهي صفة. <span class=\"en\">courageously</span> ظرف، و <span class=\"en\">courage</span> اسم."},
+    {q:"\"Cheap\" and \"...........\" are antonyms.",opts:["expensive","dangerous","brave","kind"],a:0,
+     why:"<b>expensive</b> = غالي، ودي عكس <span class=\"en\">cheap</span> (رخيص) بالظبط."},
+    {q:"To ........... means to feel admiration for someone.",opts:["respect","inspire","defend","continue"],a:0,
+     why:"<b>respect</b> = يحترم / <span class=\"en\">to feel admiration for someone</span>. <span class=\"en\">inspire</span> = يُلهم، <span class=\"en\">defend</span> = يدافع."},
+    {q:"Ahmed is a ........... soldier; he is not afraid of danger.",opts:["brave","cowardly","late","atomic"],a:0,
+     why:"<b>brave</b> = شجاع / <span class=\"en\">not afraid of danger</span>. <span class=\"en\">cowardly</span> (جبان) هي العكس تمامًا."},
+    {q:"The ........... defended their country bravely.",opts:["soldiers","accidents","symbols","wishes"],a:0,
+     why:"<b>soldiers</b> = جنود، ودول اللي بيدافعوا عن البلد. لاحظ <span class=\"en\">defended</span> (جمع) معاهم."},
+    {q:"She is very ........... ; she always helps other people.",opts:["caring","expensive","late","atomic"],a:0,
+     why:"<b>caring</b> = حنون / <span class=\"en\">kind and helpful to other people</span>، وده اللي بيوصف اللي بيساعد الناس."},
+    {q:"Dinosaurs ........... thousands of years ago.",opts:["died out","died in","died of","died for"],a:0,
+     why:"<b>die out</b> = ينقرض. الديناصورات انقرضت، مش ماتت في مكان ولا بسبب مرض."},
+    {q:"My grandfather ........... Cairo in 2004.",opts:["died in","died of","died out","died for"],a:0,
+     why:"<b>die in</b> + مكان/سنة. <span class=\"en\">Cairo</span> و 2004 دول مكان وتاريخ، مش سبب."},
+    {q:"He wants to ........... a PhD in physics.",opts:["get","do","make","take"],a:0,
+     why:"المتلازمة الصح: <b>get a PhD</b> (زي <span class=\"en\">get a new job</span>). منقولش <span class=\"en\">do</span> أو <span class=\"en\">make</span>."},
+    {q:"The teacher ........... her students to try again.",opts:["encouraged","encouragement","courageous","courage"],a:0,
+     why:"محتاجين <b>فعل</b> في الماضي: <span class=\"en\">encourage → encouraged</span>. <span class=\"en\">encouragement</span> اسم، <span class=\"en\">courageous</span> صفة."}
+  ],
+  match:[
+    {w:"hero",def:"a person who does great things for others"},
+    {w:"role model",def:"someone you admire and try to be like"},
+    {w:"courage",def:"being brave when something is difficult"},
+    {w:"achievement",def:"success in reaching a goal"},
+    {w:"determined",def:"not giving up easily"},
+    {w:"admire",def:"to like and respect someone very much"}
+  ],
+  matchPool:[
+    "a person who does great things for others",
+    "someone you admire and try to be like",
+    "being brave when something is difficult",
+    "success in reaching a goal",
+    "not giving up easily",
+    "to like and respect someone very much",
+    "to protect someone from danger",
+    "a member of an army"
+  ],
+  fill:[
+    {q:"A person who does great things for others is a ...........",a:["hero"],why:"<b>hero</b> = بطل."},
+    {q:"My father is my ........... ; I want to be like him.",a:["role model","role-model"],why:"<b>role model</b> = قدوة."},
+    {q:"She showed great ........... when she saved the child from the fire.",a:["courage"],why:"<b>courage</b> = شجاعة (اسم، وgreat بيوصف الاسم)."},
+    {q:"Building a new school is an amazing ...........",a:["achievement"],why:"<b>achievement</b> = إنجاز."},
+    {q:"The soldiers ........... their country bravely yesterday.",a:["defended"],why:"الماضي من defend = <b>defended</b> (فعل عادي بياخد -ed، ويوم أمس يعني ماضي)."},
+    {q:"We ........... our teachers because they help us.",a:["respect"],why:"<b>respect</b> = يحترم. مع we في المضارع الفعل يفضل زي ما هو."},
+    {q:"He was ........... to win, so he trained every day.",a:["determined"],why:"<b>determined</b> = مصمم. was + صفة."},
+    {q:"A lot of people die ........... cancer every year.",a:["of"],why:"<b>die of</b> + السبب (مرض): cancer."},
+    {q:"Dinosaurs died ........... thousands of years ago.",a:["out"],why:"<b>die out</b> = ينقرض."},
+    {q:"My grandfather died ........... Cairo in 2004.",a:["in"],why:"<b>die in</b> + المكان أو السنة: Cairo / 2004."}
+  ],
+  order:[
+    {tokens:["is","Mohammed Salah","hero","my","favourite"],answer:"Mohammed Salah is my favourite hero."},
+    {tokens:["my","father","role model","is","my"],answer:"My father is my role model."},
+    {tokens:["the soldiers","bravely","defended","their country"],answer:"The soldiers defended their country bravely."},
+    {tokens:["was","she","to","determined","finish","the race"],answer:"She was determined to finish the race."},
+    {tokens:["never","give up","you","should"],answer:"You should never give up."},
+    {tokens:["Egypt","known","is","for","its long history"],answer:"Egypt is known for its long history."},
+    {tokens:["died","dinosaurs","out","thousands of years ago"],answer:"Dinosaurs died out thousands of years ago."}
+  ],
+  prep:[
+    {q:"My grandfather died ........... Cairo in 2004.",opts:["in","of","out","for"],a:0,why:"<b>die in</b> + مكان/سنة."},
+    {q:"A lot of people die ........... cancer every year.",opts:["of","in","out","on"],a:0,why:"<b>die of</b> + السبب (مرض)."},
+    {q:"Dinosaurs died ........... thousands of years ago.",opts:["out","in","of","for"],a:0,why:"<b>die out</b> = ينقرض."},
+    {q:"Egypt is known ........... its long history.",opts:["for","of","in","with"],a:0,why:"<b>be known for</b> = معروف بـ."},
+    {q:"She takes care ........... her little brother.",opts:["of","for","in","on"],a:0,why:"<b>take care of</b> = يعتني بـ."},
+    {q:"He was late ........... school this morning.",opts:["for","to","in","at"],a:0,why:"<b>late for</b> + المكان/الحدث: late for school."},
+    {q:"They went ........... a trip to Alexandria.",opts:["on","in","for","at"],a:0,why:"<b>go on a trip</b> (وكمان go on vacation)."},
+    {q:"I want to be a pilot when I grow ...........",opts:["up","on","in","out"],a:0,why:"<b>grow up</b> = يكبر."},
+    {q:"The flag is a symbol ........... our country.",opts:["of","for","in","on"],a:0,why:"<b>a symbol of</b> = رمز لـ."},
+    {q:"My uncle moved ........... Cairo last year.",opts:["to","in","at","for"],a:0,why:"<b>move to</b> = ينتقل إلى."}
+  ],
+  write:[
+    {prompt:"Write a sentence about your role model.",kw:["role model"],model:"My father is my role model because he is kind and hard-working."},
+    {prompt:"Write a sentence using the word \"determined\".",kw:["determined"],model:"She was determined to pass the exam, so she studied every day."},
+    {prompt:"Write a sentence using the word \"courage\".",kw:["courage"],model:"The firefighter showed great courage when he saved the child."},
+    {prompt:"Write a sentence using \"die of\".",kw:["die of"],model:"Many people die of cancer every year."},
+    {prompt:"Write a sentence using the word \"achievement\".",kw:["achievement"],model:"Winning the competition was a great achievement."}
+  ]
+};
+
+var DICT = ["hero","inspire","courage","determined","achievement","respect","soldier","knowledge","scientist","symbol","community","encourage","admiration","obedient"];
+</script>
+
+<script>
+/* ============================================================
+   المنطق
+   ============================================================ */
+(function(){
+  "use strict";
+  var KEY = "moamen_unit3_v1";
+  var S = {visited:{},sets:{},missed:[],dict:{right:0,total:0},known:[]};
+  try{ var raw = localStorage.getItem(KEY); if(raw){ var o=JSON.parse(raw); if(o&&typeof o==="object"){ S.visited=o.visited||{}; S.sets=o.sets||{}; S.missed=o.missed||[]; S.dict=o.dict||{right:0,total:0}; S.known=o.known||[]; } } }catch(e){}
+  S.visited["p-overview"]=1;
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];}); }
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function norm(s){ return String(s).toLowerCase().replace(/[.,!?;:"'’“”]/g,"").replace(/\s+/g," ").trim(); }
+  function toast(msg){ var el=$("#sr"); if(el){ el.textContent=msg; } }
+
+  /* ---------------- النطق ---------------- */
+  var VOICE=null, slow=false;
+  function pickVoice(){
+    if(!("speechSynthesis" in window)) return;
+    var vs = window.speechSynthesis.getVoices()||[];
+    VOICE = vs.filter(function(v){return /^en[-_](US|GB|AU|CA)/i.test(v.lang);})[0]
+         || vs.filter(function(v){return /^en/i.test(v.lang);})[0] || null;
+  }
+  if("speechSynthesis" in window){
+    pickVoice();
+    window.speechSynthesis.onvoiceschanged = pickVoice;
+  }
+  function speak(text){
+    if(!("speechSynthesis" in window)){ toast("النطق مش متاح في المتصفح ده"); return; }
+    try{
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(String(text));
+      u.lang = "en-US";
+      if(VOICE) u.voice = VOICE;
+      u.rate = slow ? 0.62 : 0.92;
+      u.pitch = 1;
+      window.speechSynthesis.speak(u);
+    }catch(e){ toast("مش قادر أشغّل النطق"); }
+  }
+
+  /* ---------------- التبويبات ---------------- */
+  var PANELS = ["p-overview","p-vocab","p-suffix","p-irregular","p-expr","p-syn","p-rewind","p-flash","p-dict","p-ex"];
+  var tabs = $$("#tabs .tab");
+  function show(id){
+    if(PANELS.indexOf(id)<0) return;
+    tabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-panel")===id ? "true":"false"); });
+    $$(".panel").forEach(function(p){ p.classList.toggle("active", p.id===id); });
+    S.visited[id]=1; save(); progress();
+    try{ window.scrollTo({top:0,behavior:"smooth"}); }catch(e){ window.scrollTo(0,0); }
+    if(id==="p-flash" && window.__initFlash) window.__initFlash();
+    if(id==="p-dict" && window.__initDict) window.__initDict();
+  }
+  tabs.forEach(function(t){ t.addEventListener("click", function(){ show(t.getAttribute("data-panel")); }); });
+  $$("[data-goto]").forEach(function(b){ b.addEventListener("click", function(){ show(b.getAttribute("data-goto")); }); });
+
+  /* ---------------- شريط التقدم ---------------- */
+  var SETS = ["mcq","match","fill","order","prep","write"];
+  function progress(){
+    var v=0; PANELS.forEach(function(p){ if(S.visited[p]) v++; });
+    var d=0; SETS.forEach(function(k){ if(S.sets[k] && S.sets[k].done) d++; });
+    var pct = Math.round((v+d)/(PANELS.length+SETS.length)*100);
+    $("#progBar").style.width = pct+"%";
+    $("#progTxt").textContent = pct+"%";
+  }
+
+  /* ---------------- المفردات ---------------- */
+  var vGroup="all", vQuery="";
+  function renderVocab(){
+    var list = VOCAB.filter(function(v){
+      if(vGroup!=="all" && v.g!==vGroup) return false;
+      if(!vQuery) return true;
+      var q=vQuery.toLowerCase();
+      return (v.w+" "+v.def+" "+v.ex+" "+v.ar).toLowerCase().indexOf(q)>=0;
+    });
+    var html = list.map(function(v){
+      return '<article class="vcard">'
+        + '<div class="vcard-top"><span class="w en">'+esc(v.w)+'</span><span class="pos">'+esc(v.pos)+'</span>'
+        + '<button class="say" type="button" data-say="'+esc(v.w)+'" aria-label="اسمع '+esc(v.w)+'">🔊</button></div>'
+        + '<div class="def">'+esc(v.def)+'</div>'
+        + '<div class="ex">'+esc(v.ex)+'</div>'
+        + '<div class="ar">'+esc(v.ar)+'</div></article>';
+    }).join("");
+    $("#vocabGrid").innerHTML = html || '<p class="mini">مفيش كلمة بالبحث ده.</p>';
+    $("#vocabCount").textContent = "بتشوف "+list.length+" كلمة من "+VOCAB.length+".";
+    $$("#vocabGrid [data-say]").forEach(function(b){ b.addEventListener("click", function(){ speak(b.getAttribute("data-say")); }); });
+  }
+  (function(){
+    var chips=$("#vocabChips"); if(!chips) return;
+    var defs=[["all","كل الكلمات"],["key","كلمات الدرس"],["l1","الدرس الأول · العلم"],["l2","الدرس الثاني"]];
+    chips.innerHTML = defs.map(function(d,i){
+      return '<button class="chip" type="button" data-g="'+d[0]+'" aria-pressed="'+(i===0?"true":"false")+'">'+d[1]+'</button>';
+    }).join("");
+    $$(".chip", chips).forEach(function(c){
+      c.addEventListener("click", function(){
+        vGroup=c.getAttribute("data-g");
+        $$(".chip", chips).forEach(function(x){ x.setAttribute("aria-pressed", x===c?"true":"false"); });
+        renderVocab();
+      });
+    });
+  })();
+  var vs=$("#vocabSearch");
+  if(vs) vs.addEventListener("input", function(){ vQuery=vs.value.trim(); renderVocab(); });
+  var st=$("#slowToggle");
+  if(st) st.addEventListener("click", function(){
+    slow=!slow; st.setAttribute("aria-pressed", slow?"true":"false"); st.textContent = slow? "نطق عادي":"نطق بطيء";
+  });
+
+  /* كلمات سريعة في النظرة العامة */
+  (function(){
+    var box=$("#quickWords"); if(!box) return;
+    var pick = VOCAB.filter(function(v){return v.g==="key";}).slice(0,12);
+    box.innerHTML = pick.map(function(v){
+      return '<button class="chip" type="button" data-say="'+esc(v.w)+'">🔊 <span class="en">'+esc(v.w)+'</span> · '+esc(v.ar)+'</button>';
+    }).join("");
+    $$("#quickWords [data-say]").forEach(function(b){ b.addEventListener("click", function(){ speak(b.getAttribute("data-say")); }); });
+  })();
+
+  /* ---------------- جدول السوابق واللواحق ---------------- */
+  $("#suffixBody").innerHTML = SUFFIX.map(function(r){
+    return '<tr><td class="en-cell">'+r.suf+'</td><td>'+r.fn+'</td><td class="en-cell">'+r.word+'<span style="font-family:var(--ff-ar);font-weight:600;color:var(--muted)"> ('+r.meaning+')</span></td>'
+      +'<td class="en-cell">'+r.after+'</td><td class="ar-cell">'+r.afterAr+'</td></tr>';
+  }).join("");
+
+  /* ---------------- جدول الأفعال الشاذة ---------------- */
+  $("#irregularBody").innerHTML = IRREG.map(function(r){
+    return '<tr><td class="en-cell">'+r.p+'</td><td class="en-cell">'+r.pa+'</td><td class="en-cell">'+r.pp+'</td><td class="ar-cell">'+r.ar+'</td></tr>';
+  }).join("");
+
+  /* ---------------- التعبيرات والمرادفات ---------------- */
+  $("#exprBody").innerHTML = EXPR.map(function(r){
+    return '<tr><td class="en-cell">'+esc(r[0])+'</td><td>'+esc(r[1])+'</td><td class="en-cell">'+esc(r[2])+'</td></tr>';
+  }).join("");
+  $("#synBody").innerHTML = SYN.map(function(r){
+    return '<tr><td class="en-cell">'+esc(r[0])+'</td><td class="en-cell">'+esc(r[1])+'</td><td class="en-cell">'+esc(r[2])+'</td><td class="ar-cell">'+esc(r[3])+'</td></tr>';
+  }).join("");
+  $("#collBody").innerHTML = COLL.map(function(r){
+    return '<tr><td class="en-cell">'+esc(r[0])+'</td><td class="en-cell">'+esc(r[1])+'</td><td class="en-cell">'+esc(r[2])+'</td></tr>';
+  }).join("");
+  $("#rewindBody").innerHTML = REWIND.map(function(r){
+    return '<tr><td class="en-cell">'+esc(r.w)+'</td><td class="ar-cell">'+esc(r.ar)+'</td><td>'+esc(r.pos)+'</td>'
+      +'<td><button class="btn sm" type="button" data-say="'+esc(r.w)+'">🔊</button></td></tr>';
+  }).join("");
+  $$("#rewindBody [data-say]").forEach(function(b){ b.addEventListener("click", function(){ speak(b.getAttribute("data-say")); }); });
+
+  /* ---------------- محرّك أسئلة الاختيار ---------------- */
+  function choiceBlock(item, idx, name){
+    var opts = shuffle(item.opts.map(function(o,i){ return {t:o, ok:(i===item.a)}; }));
+    var btns = opts.map(function(o,k){
+      return '<button class="opt" type="button" data-ok="'+(o.ok?"1":"0")+'" data-t="'+esc(o.t)+'">'
+        + '<span class="k">'+"abcd"[k]+'</span><span>'+esc(o.t)+'</span></button>';
+    }).join("");
+    return '<div class="q" data-q="'+idx+'" data-name="'+name+'">'
+      + '<div class="q-top"><span class="q-num">'+(idx+1)+'</span><div class="q-text en" style="direction:ltr;text-align:left">'+item.q+'</div></div>'
+      + '<div class="opts">'+btns+'</div><div class="explain" style="display:none"></div></div>';
+  }
+  function wireChoice(root){
+    $$(".opt", root).forEach(function(b){
+      b.addEventListener("click", function(){
+        var q=b.closest(".q"); if(!q || q.getAttribute("data-locked")==="1") return;
+        $$(".opt", q).forEach(function(x){ x.classList.remove("sel"); });
+        b.classList.add("sel");
+      });
+    });
+  }
+  function gradeChoice(root){
+    var qs=$$(".q", root), right=0, answered=0;
+    qs.forEach(function(q){
+      var sel=$(".opt.sel", q), ex=$(".explain", q);
+      q.setAttribute("data-locked","1");
+      var correctBtn = $$(".opt", q).filter(function(b){ return b.getAttribute("data-ok")==="1"; })[0];
+      if(!sel){
+        ex.className="explain"; ex.style.display="block";
+        ex.innerHTML="<b>ما اخترتش إجابة.</b> الإجابة الصح: <b>"+esc(correctBtn.getAttribute("data-t"))+"</b>";
+        correctBtn.classList.add("correct");
+        $$(".opt", q).forEach(function(b){ b.disabled=true; });
+        return;
+      }
+      answered++;
+      var ok = sel.getAttribute("data-ok")==="1";
+      if(ok){ right++; sel.classList.add("correct"); q.classList.add("done-good");
+        ex.className="explain ok"; ex.style.display="block"; ex.innerHTML="<b>صح ✓</b> "+ (q.getAttribute("data-why")||"");
+      } else {
+        sel.classList.add("wrong"); correctBtn.classList.add("correct"); q.classList.add("done-bad");
+        ex.className="explain no"; ex.style.display="block";
+        ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(correctBtn.getAttribute("data-t"))+"</b>. "+ (q.getAttribute("data-why")||"");
+      }
+      $$(".opt", q).forEach(function(b){ b.disabled=true; });
+    });
+    return {right:right, total:qs.length, answered:answered};
+  }
+  function buildChoiceSet(containerId, items, why){
+    var root=$(containerId); if(!root) return;
+    root.innerHTML = items.map(function(it,i){ return choiceBlock(it,i,containerId); }).join("");
+    // store explanation on the question node
+    $$(".q", root).forEach(function(q,i){ q.setAttribute("data-why", items[i].why||""); });
+    wireChoice(root);
+  }
+
+  /* ---------------- 1) MCQ ---------------- */
+  buildChoiceSet("#ex-mcq", EX.mcq);
+  /* ---------------- 5) حروف الجر ---------------- */
+  buildChoiceSet("#ex-prep", EX.prep);
+
+  /* ---------------- 2) التوصيل ---------------- */
+  function buildMatch(){
+    var root=$("#ex-match"); if(!root) return;
+    var pool = shuffle(EX.matchPool);
+    root.innerHTML = EX.match.map(function(m,i){
+      var opts = '<option value="">اختار المعنى…</option>' + pool.map(function(p){
+        return '<option value="'+esc(p)+'">'+esc(p)+'</option>';
+      }).join("");
+      return '<div class="pair-row" data-q="'+i+'"><div class="left">'+esc(m.w)+'</div><select aria-label="معنى '+esc(m.w)+'">'+opts+'</select></div>';
+    }).join("");
+  }
+  function gradeMatch(){
+    var root=$("#ex-match"), rows=$$(".pair-row", root), right=0;
+    rows.forEach(function(r,i){
+      var sel=$("select", r), want=EX.match[i].def;
+      sel.disabled=true;
+      if(norm(sel.value)===norm(want)){ right++; sel.classList.add("ok"); }
+      else { sel.classList.add("no"); }
+    });
+    return {right:right, total:rows.length};
+  }
+
+  /* ---------------- 3) أكمل الفراغ ---------------- */
+  function buildFill(){
+    var root=$("#ex-fill"); if(!root) return;
+    root.innerHTML = EX.fill.map(function(f,i){
+      return '<div class="q" data-q="'+i+'"><div class="q-top"><span class="q-num">'+(i+1)+'</span><div class="q-text en" style="direction:ltr;text-align:left">'+esc(f.q)+'</div></div>'
+        + '<input class="dict-input" style="font-size:17px;padding:10px" type="text" autocomplete="off" spellcheck="false" placeholder="write the missing word" aria-label="الإجابة">'
+        + '<div class="explain" style="display:none"></div></div>';
+    }).join("");
+  }
+  function gradeFill(){
+    var root=$("#ex-fill"), qs=$$(".q", root), right=0;
+    qs.forEach(function(q,i){
+      var inp=$("input", q), ex=$(".explain", q), f=EX.fill[i];
+      var val=norm(inp.value);
+      var ok = f.a.some(function(a){ return norm(a)===val; }) && val!=="";
+      inp.disabled=true;
+      if(ok){ right++; inp.classList.add("ok"); ex.className="explain ok"; }
+      else { inp.classList.add("no"); ex.className="explain no"; }
+      ex.style.display="block";
+      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة الصح: <b>"+esc(f.a[0])+"</b>. ") + (f.why||"");
+    });
+    return {right:right, total:qs.length};
+  }
+
+  /* ---------------- 4) ترتيب الكلمات ---------------- */
+  function buildOrder(){
+    var root=$("#ex-order"); if(!root) return;
+    root.innerHTML = EX.order.map(function(o,i){
+      var toks = shuffle(o.tokens).map(function(t,k){
+        return '<button class="token" type="button" data-t="'+esc(t)+'">'+esc(t)+'</button>';
+      }).join("");
+      return '<div class="q" data-q="'+i+'"><div class="q-top"><span class="q-num">'+(i+1)+'</span><div class="q-text">رتّب الكلمات لتكوين جملة صحيحة</div></div>'
+        + '<div class="build" data-build><span class="empty">دوس على الكلمات بالترتيب…</span></div>'
+        + '<div class="tokens" style="margin-top:9px" data-pool>'+toks+'</div>'
+        + '<div class="explain" style="display:none"></div></div>';
+    }).join("");
+    $$(".q", root).forEach(function(q){
+      var build=$("[data-build]", q), pool=$("[data-pool]", q);
+      function refresh(){
+        var empty=$(".empty", build);
+        if(!$(".token", build) && !empty){ build.innerHTML='<span class="empty">دوس على الكلمات بالترتيب…</span>'; }
+        if($(".token", build) && empty) empty.remove();
+      }
+      pool.addEventListener("click", function(e){
+        var b=e.target.closest(".token"); if(!b || q.getAttribute("data-locked")==="1") return;
+        b.parentNode.removeChild(b); build.appendChild(b); refresh();
+      });
+      build.addEventListener("click", function(e){
+        var b=e.target.closest(".token"); if(!b || q.getAttribute("data-locked")==="1") return;
+        b.parentNode.removeChild(b); pool.appendChild(b); refresh();
+      });
+    });
+  }
+  function gradeOrder(){
+    var root=$("#ex-order"), qs=$$(".q", root), right=0;
+    qs.forEach(function(q,i){
+      var built=$$("[data-build] .token", q).map(function(b){ return b.getAttribute("data-t"); }).join(" ");
+      var ex=$(".explain", q), want=EX.order[i].answer;
+      q.setAttribute("data-locked","1");
+      var ok = norm(built)===norm(want);
+      if(ok){ right++; q.classList.add("done-good"); ex.className="explain ok"; }
+      else { q.classList.add("done-bad"); ex.className="explain no"; }
+      ex.style.display="block";
+      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>مش مظبوط ✗</b> الجملة الصح: <b>"+esc(want)+"</b>. ") + "الجملة لازم تبدأ بحرف كبير وتنتهي بنقطة.";
+    });
+    return {right:right, total:qs.length};
+  }
+
+  /* ---------------- 6) اكتب جملة ---------------- */
+  function buildWrite(){
+    var root=$("#ex-write"); if(!root) return;
+    root.innerHTML = EX.write.map(function(w,i){
+      return '<div class="q" data-q="'+i+'"><div class="q-top"><span class="q-num">'+(i+1)+'</span><div class="q-text">'+esc(w.prompt)+'</div></div>'
+        + '<textarea class="write" spellcheck="false" placeholder="Write your sentence here…" aria-label="جملتك"></textarea>'
+        + '<div class="explain" style="display:none"></div></div>';
+    }).join("");
+  }
+  function gradeWrite(){
+    var root=$("#ex-write"), qs=$$(".q", root), right=0;
+    qs.forEach(function(q,i){
+      var ta=$("textarea", q), ex=$(".explain", q), w=EX.write[i];
+      var val=(ta.value||"").trim(), low=norm(val);
+      var words=val? val.split(/\s+/).filter(Boolean).length : 0;
+      var hasKw = w.kw.some(function(k){ return low.indexOf(norm(k))>=0; });
+      var ok = hasKw && words>=4;
+      if(ok) right++;
+      ex.style.display="block";
+      ex.className = "explain " + (ok? "ok":"no");
+      var msg;
+      if(!val) msg = "<b>ما كتبتش جملة.</b> ";
+      else if(!hasKw) msg = "<b>نسيت تستخدم </b><b class='en'>"+esc(w.kw[0])+"</b>. ";
+      else if(words<4) msg = "<b>الجملة قصيرة جدًا.</b> اكتب جملة كاملة (4 كلمات على الأقل). ";
+      else msg = "<b>تمام ✓ استخدمت الكلمة في جملة كاملة.</b> ";
+      ex.innerHTML = msg + '<div class="model"><b>جملة نموذجية:</b> '+esc(w.model)+'</div>';
+    });
+    return {right:right, total:qs.length};
+  }
+
+  /* ---------------- التصحيح الكلي ---------------- */
+  var builders = {
+    mcq:function(){ buildChoiceSet("#ex-mcq", EX.mcq); },
+    match:buildMatch, fill:buildFill, order:buildOrder,
+    prep:function(){ buildChoiceSet("#ex-prep", EX.prep); },
+    write:buildWrite
+  };
+  var graders = {mcq:function(){return gradeChoice($("#ex-mcq"));}, match:gradeMatch, fill:gradeFill, order:gradeOrder, prep:function(){return gradeChoice($("#ex-prep"));}, write:gradeWrite};
+  var names = {mcq:"اختيار من متعدد", match:"توصيل", fill:"أكمل الفراغ", order:"ترتيب الكلمات", prep:"حروف الجر", write:"اكتب جملة"};
+
+  function markDone(set, res){
+    S.sets[set] = {right:res.right, total:res.total, done:true, at:Date.now()};
+    save(); progress(); finalCard();
+    var d=$("#done-"+set);
+    if(d){
+      d.className="section-done show";
+      d.textContent = "خلصت المجموعة: "+res.right+" من "+res.total+" صح ("+Math.round(res.right/res.total*100)+"%).";
+    }
+    toast("نتيجة "+names[set]+": "+res.right+" من "+res.total);
+  }
+  $$("[data-check]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var set=b.getAttribute("data-check");
+      var res=graders[set]();
+      markDone(set,res);
+    });
+  });
+  $$("[data-reset]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var set=b.getAttribute("data-reset");
+      if(builders[set]) builders[set]();
+      var d=$("#done-"+set); if(d){ d.className="section-done"; d.textContent=""; }
+      delete S.sets[set]; save(); progress(); finalCard();
+    });
+  });
+
+  function finalCard(){
+    var totals={mcq:EX.mcq.length, match:EX.match.length, fill:EX.fill.length, order:EX.order.length, prep:EX.prep.length, write:EX.write.length};
+    var all=0, got=0, doneSets=0, parts=[];
+    SETS.forEach(function(k){
+      all += totals[k];
+      if(S.sets[k] && S.sets[k].done){ got += S.sets[k].right; doneSets++; parts.push(names[k]+": "+S.sets[k].right+"/"+totals[k]); }
+    });
+    var pct = all? Math.round(got/all*100) : 0;
+    var ring=$("#finalRing"); ring.style.setProperty("--p", pct);
+    $("#finalPct").textContent = pct+"%";
+    $("#finalDetail").textContent = parts.length? parts.join(" · ") : "";
+    var msg;
+    if(!doneSets) msg="لسه ما بدأتش التمارين";
+    else if(pct>=90) msg="ممتاز جدًا! إنت جاهز للامتحان 🎉";
+    else if(pct>=75) msg="حلو أوي — راجع الغلطات وهتوصل للأعلى";
+    else if(pct>=50) msg="كمان شوية — ذاكر المفردات والفلاش كاردز وبعدين عيد";
+    else msg="ابدأ من المفردات والفلاش كاردز، وبعدين ارجع للتمارين";
+    $("#finalMsg").textContent = msg;
+  }
+  $("#allReset").addEventListener("click", function(){
+    SETS.forEach(function(k){
+      if(builders[k]) builders[k]();
+      var d=$("#done-"+k); if(d){ d.className="section-done"; d.textContent=""; }
+    });
+    S.sets={}; save(); progress(); finalCard();
+    toast("اتصفّرت التمارين");
+  });
+  renderVocab();
+  buildMatch(); buildFill(); buildOrder(); buildWrite();
+  finalCard(); progress();
+
+  $("#resetBtn").addEventListener("click", function(){
+    if(!confirm("هتمسح كل التقدم على الجهاز (النتايج والكلمات اللي غلطت فيها). تكمل؟")) return;
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    location.reload();
+  });
+})();
+</script>
+
+<script>
+/* ============================================================
+   تدريبات صغيرة داخل الأقسام + الفلاش كاردز + الإملاء
+   ============================================================ */
+(function(){
+  "use strict";
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];}); }
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function norm(s){ return String(s).toLowerCase().replace(/[.,!?;:"'’“”]/g,"").replace(/\s+/g," ").trim(); }
+  var KEY="moamen_unit3_v1";
+  function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||{}; }catch(e){ return {}; } }
+  function save(o){ try{ localStorage.setItem(KEY, JSON.stringify(o)); }catch(e){} }
+  var STATE = load();
+  if(!STATE.missed) STATE.missed=[];
+  if(!STATE.dict) STATE.dict={right:0,total:0};
+  function persist(){ save(STATE); }
+
+  /* ---------- محرك أسئلة الاختيار المصغّر ---------- */
+  function miniChoice(rootId, items, checkId, doneId, label){
+    var root=$(rootId); if(!root) return;
+    function build(){
+      root.innerHTML = items.map(function(it,i){
+        var opts=shuffle(it.opts.map(function(o,k){ return {t:o, ok:(k===it.a)}; }));
+        return '<div class="q" data-q="'+i+'"><div class="q-top"><span class="q-num">'+(i+1)+'</span><div class="q-text">'+it.q+'</div></div>'
+          + '<div class="opts">'+opts.map(function(o,k){
+              return '<button class="opt" type="button" data-ok="'+(o.ok?"1":"0")+'" data-t="'+esc(o.t)+'"><span class="k">'+"abcd"[k]+'</span><span>'+esc(o.t)+'</span></button>';
+            }).join("")+'</div><div class="explain" style="display:none"></div></div>';
+      }).join("");
+      $$(".opt", root).forEach(function(b){
+        b.addEventListener("click", function(){
+          var q=b.closest(".q"); if(q.getAttribute("data-locked")==="1") return;
+          $$(".opt", q).forEach(function(x){ x.classList.remove("sel"); });
+          b.classList.add("sel");
+        });
+      });
+    }
+    build();
+    var done=$(doneId);
+    $(checkId).addEventListener("click", function(){
+      var qs=$$(".q", root), right=0;
+      qs.forEach(function(q,i){
+        if(q.getAttribute("data-locked")==="1"){ if(q.classList.contains("done-good")) right++; return; }
+        var sel=$(".opt.sel", q), ex=$(".explain", q);
+        var cb=$$(".opt", q).filter(function(b){ return b.getAttribute("data-ok")==="1"; })[0];
+        q.setAttribute("data-locked","1");
+        $$(".opt", q).forEach(function(b){ b.disabled=true; });
+        if(sel && sel.getAttribute("data-ok")==="1"){
+          right++; sel.classList.add("correct"); q.classList.add("done-good");
+          ex.className="explain ok"; ex.style.display="block"; ex.innerHTML="<b>صح ✓</b> "+(items[i].why||"");
+        } else {
+          if(sel) sel.classList.add("wrong");
+          cb.classList.add("correct"); q.classList.add("done-bad");
+          ex.className="explain no"; ex.style.display="block";
+          ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(cb.getAttribute("data-t"))+"</b>. "+(items[i].why||"");
+        }
+      });
+      if(done){ done.className="section-done show"; done.textContent = label+": "+right+" من "+qs.length+" صح."; }
+    });
+    return {rebuild:build};
+  }
+
+  /* ---------- تدريب السوابق واللواحق ---------- */
+  miniChoice("#suffixPractice",[
+    {q:'الاسم من <b class="en">treat</b> هو ...........',opts:["treatment","treatness","treatic"],a:0,why:"<b>treat + ment = treatment</b> (علاج) — اللاحقة -ment بتحوّل الفعل لاسم."},
+    {q:'الاسم من <b class="en">achieve</b> هو ...........',opts:["achievement","achieveness","achievic"],a:0,why:"<b>achieve + ment = achievement</b> (إنجاز)."},
+    {q:'الاسم من <b class="en">kind</b> هو ...........',opts:["kindness","kindment","kindal"],a:0,why:"<b>kind + ness = kindness</b> (لطف) — -ness بتحوّل الصفة لاسم."},
+    {q:'الصفة من <b class="en">atom</b> هي ...........',opts:["atomic","atomous","atomment"],a:0,why:"<b>atom + ic = atomic</b> (ذري) — -ic بتحوّل الاسم لصفة."},
+    {q:'الصفة من <b class="en">nature</b> هي ...........',opts:["natural","natureous","naturement"],a:0,why:"<b>nature + al = natural</b> (طبيعي) — بنشيل الـ e ونضيف -al."},
+    {q:'الصفة من <b class="en">courage</b> هي ...........',opts:["courageous","couragement","courageal"],a:0,why:"<b>courage + ous = courageous</b> (شجاع) — بنشيل الـ e ونضيف -ous."}
+  ], "#suffixCheck", "#suffixDone", "تدريب اللواحق");
+
+  /* ---------- تدريب الأفعال الشاذة ---------- */
+  (function(){
+    var root=$("#irregularPractice"); if(!root) return;
+    var items = shuffle(IRREG).slice(0,6).map(function(v){
+      var askPP = Math.random()<0.5;
+      return {p:v.p, pa:v.pa, pp:v.pp, askPP:askPP, want:(askPP? v.pp : v.pa), ar:v.ar};
+    });
+    function build(){
+      root.innerHTML = items.map(function(it,i){
+        return '<div class="q" data-q="'+i+'"><div class="q-top"><span class="q-num">'+(i+1)+'</span>'
+          +'<div class="q-text"><span class="en">'+it.p+'</span> — اكتب الـ'+(it.askPP?"P.P. (التصريف التالت)":"Past (الماضي)")+'</div></div>'
+          +'<input class="dict-input" style="font-size:17px;padding:10px" type="text" autocomplete="off" spellcheck="false" placeholder="'+(it.askPP?"past participle":"past")+'" aria-label="التصريف">'
+          +'<div class="explain" style="display:none"></div></div>';
+      }).join("");
+    }
+    build();
+    $("#irrCheck").addEventListener("click", function(){
+      var qs=$$(".q", root), right=0;
+      qs.forEach(function(q,i){
+        var it=items[i], inp=$("input", q), ex=$(".explain", q);
+        var ok = norm(inp.value)===norm(it.want);
+        if(ok) right++;
+        inp.disabled=true; inp.classList.add(ok?"ok":"no");
+        ex.style.display="block"; ex.className="explain "+(ok?"ok":"no");
+        ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة: <b>"+esc(it.want)+"</b>. ")
+          + "التصريفات: <b class='en'>"+it.p+" — "+it.pa+" — "+it.pp+"</b> ("+it.ar+").";
+      });
+      var d=$("#irrDone"); d.className="section-done show"; d.textContent="تدريب الأفعال الشاذة: "+right+" من "+qs.length+" صح.";
+    });
+    $("#irrReset").addEventListener("click", function(){
+      build(); $("#irrDone").className="section-done"; $("#irrDone").textContent="";
+    });
+  })();
+
+  /* ---------- تدريب المرادفات والأضداد ---------- */
+  miniChoice("#synPractice",[
+    {q:'مرادف <b class="en">brave</b> هو ...........',opts:["courageous","cowardly","expensive"],a:0,why:"courageous = شجاع (نفس المعنى). cowardly = جبان، ودي الضد."},
+    {q:'ضد <b class="en">brave</b> هو ...........',opts:["cowardly","courageous","bravely"],a:0,why:"cowardly = جبان، ودي عكس brave بالظبط."},
+    {q:'مرادف <b class="en">inspire</b> هو ...........',opts:["motivate","discourage","neglect"],a:0,why:"motivate = يحفّز، نفس معنى inspire. discourage = يثبّط، ودي الضد."},
+    {q:'ضد <b class="en">peace</b> هو ...........',opts:["war","harmony","calm"],a:0,why:"war = حرب، ودي عكس peace (سلام). harmony = وئام، ودي مرادف."},
+    {q:'ضد <b class="en">cheap</b> هو ...........',opts:["expensive","inexpensive","small"],a:0,why:"expensive = غالي، عكس cheap (رخيص)."},
+    {q:'المتلازمة الصح مع <b class="en">a goal</b> هي ...........',opts:["reach","make","do"],a:0,why:"بنقول <b>reach a goal</b> (نوصل لهدف) و <b>achieve a goal</b>، مش make أو do."}
+  ], "#synCheck", "#synDone", "تدريب المرادفات والأضداد");
+
+  /* ---------- الفلاش كاردز ---------- */
+  var flashReady=false, deck=[], fi=0, flipped=false;
+  var CARD = {word:function(c){return c.w;},pos:function(c){return c.pos||"";},def:function(c){return c.def||"";},ar:function(c){return c.ar||"";},ex:function(c){return c.ex||"";}};
+  function buildDeck(kind){
+    if(kind==="core") return VOCAB.filter(function(v){return v.g==="key";});
+    if(kind==="all") return VOCAB.slice();
+    if(kind==="rewind") return REWIND.map(function(r){ return {w:r.w,pos:r.pos,def:"",ar:r.ar,ex:""}; });
+    if(kind==="missed"){
+      var set={}, seen={};
+      (STATE.missed||[]).forEach(function(m){ set[m]=1; });
+      return VOCAB.concat(REWIND.map(function(r){ return {w:r.w,pos:r.pos,def:"",ar:r.ar,ex:""}; }))
+        .filter(function(c){ if(!set[c.w]||seen[c.w]) return false; seen[c.w]=1; return true; });
+    }
+    return [];
+  }
+  function renderCard(){
+    if(!deck.length){
+      $("#fcWord").textContent="—"; $("#fcPos").textContent="";
+      $("#fcDef").textContent="مفيش كروت في المجموعة دي."; $("#fcAr").textContent="";
+      $("#fcEx").textContent=""; $("#fcMeta").textContent="0 / 0"; return;
+    }
+    var c=deck[fi];
+    var card=$("#flash"); card.classList.remove("flipped"); flipped=false;
+    $("#fcWord").textContent=CARD.word(c);
+    $("#fcPos").textContent=CARD.pos(c);
+    $("#fcDef").textContent=CARD.def(c)||"(من الوحدات السابقة)";
+    $("#fcAr").textContent=CARD.ar(c);
+    $("#fcEx").textContent=CARD.ex(c);
+    $("#fcMeta").textContent=(fi+1)+" / "+deck.length;
+    var missed=STATE.missed||[];
+    $("#fcStats").textContent = "عارفها: "+(STATE.known||[]).length+" · محتاجة مراجعة: "+missed.length;
+  }
+  function nextCard(){ if(!deck.length) return; fi=(fi+1)%deck.length; renderCard(); }
+  function prevCard(){ if(!deck.length) return; fi=(fi-1+deck.length)%deck.length; renderCard(); }
+  function markMissed(c){
+    var m=STATE.missed||[]; if(m.indexOf(c.w)<0){ m.push(c.w); }
+    STATE.missed=m; persist(); renderCard();
+  }
+  function markKnown(c){
+    var m=STATE.missed||[]; var i=m.indexOf(c.w); if(i>=0){ m.splice(i,1); }
+    STATE.missed=m;
+    var k=STATE.known||[]; if(k.indexOf(c.w)<0){ k.push(c.w); }
+    STATE.known=k; persist(); renderCard();
+  }
+  function initFlash(){
+    if(flashReady) return;
+    flashReady=true;
+    deck=buildDeck("core"); fi=0; renderCard();
+    $$("#flashDeck .chip").forEach(function(ch){
+      ch.addEventListener("click", function(){
+        $$("#flashDeck .chip").forEach(function(x){ x.setAttribute("aria-pressed", x===ch?"true":"false"); });
+        deck=buildDeck(ch.getAttribute("data-deck")); fi=0; renderCard();
+      });
+    });
+    $("#flash").addEventListener("click", function(){ this.classList.toggle("flipped"); flipped=this.classList.contains("flipped"); });
+    $("#fcFlip").addEventListener("click", function(){ $("#flash").classList.toggle("flipped"); });
+    $("#fcSay").addEventListener("click", function(){ if(deck[fi]) speakWord(deck[fi].w); });
+    $("#fcNext").addEventListener("click", nextCard);
+    $("#fcPrev").addEventListener("click", prevCard);
+    $("#fcKnow").addEventListener("click", function(){ if(deck[fi]){ markKnown(deck[fi]); nextCard(); } });
+    $("#fcAgain").addEventListener("click", function(){ if(deck[fi]){ markMissed(deck[fi]); nextCard(); } });
+  }
+
+  /* ---------- النطق (نسخة محلية) ---------- */
+  var VOICE=null;
+  function pickVoice(){
+    if(!("speechSynthesis" in window)) return;
+    var vs=window.speechSynthesis.getVoices()||[];
+    VOICE = vs.filter(function(v){return /^en[-_](US|GB|AU|CA)/i.test(v.lang);})[0] || vs.filter(function(v){return /^en/i.test(v.lang);})[0] || null;
+  }
+  if("speechSynthesis" in window){ pickVoice(); window.speechSynthesis.onvoiceschanged=pickVoice; }
+  function speakWord(text, rate){
+    if(!("speechSynthesis" in window)) return;
+    try{
+      window.speechSynthesis.cancel();
+      var u=new SpeechSynthesisUtterance(String(text));
+      u.lang="en-US"; if(VOICE) u.voice=VOICE; u.rate=rate||0.9;
+      window.speechSynthesis.speak(u);
+    }catch(e){}
+  }
+
+  /* ---------- الإملاء ---------- */
+  var dictReady=false, dq=[], di=-1, dRight=0, dTotal=0, advTimer=null;
+  function initDict(){
+    if(dictReady) return;
+    dictReady=true;
+    startDict();
+    $("#dictPlay").addEventListener("click", function(){ if(di>=0 && di<dq.length) speakWord(dq[di],0.9); });
+    $("#dictSlow").addEventListener("click", function(){ if(di>=0 && di<dq.length) speakWord(dq[di],0.55); });
+    $("#dictCheck").addEventListener("click", checkDict);
+    $("#dictShow").addEventListener("click", showDict);
+    $("#dictSkip").addEventListener("click", function(){ if(di>=dq.length) startDict(); else nextDict(); });
+    $("#dictInput").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); checkDict(); } });
+  }
+  function startDict(){
+    if(advTimer){ clearTimeout(advTimer); advTimer=null; }
+    dq = shuffle(DICT.slice()); di=-1; dRight=0; dTotal=0;
+    $("#dictScore").textContent="0 / 0";
+    $("#dictMissedList").textContent="لسه مفيش كلمات غلط";
+    var fb=$("#dictFeedback"); fb.style.display="none"; fb.innerHTML="";
+    var inp=$("#dictInput"); inp.disabled=false; inp.className="dict-input"; inp.value="";
+    nextDict();
+  }
+  function endDict(){
+    di=dq.length;
+    $("#dictCounter").textContent="خلصت الجلسة";
+    var inp=$("#dictInput"); inp.value=""; inp.disabled=true; inp.className="dict-input";
+    $("#dictLetters").innerHTML="";
+    var fb=$("#dictFeedback"); fb.style.display="block"; fb.className="explain ok";
+    fb.innerHTML="<b>خلصت "+dTotal+" كلمة: "+dRight+" صح.</b> "+(dTotal>0 && dRight===dTotal? "ممتاز! كل حاجة صح 🎉" : "الكلمات اللي غلطت فيها اتحفظت في «اللي غلطت فيها» — ارجع لها.");
+  }
+  function nextDict(){
+    if(advTimer){ clearTimeout(advTimer); advTimer=null; }
+    di++;
+    if(di>=dq.length){ endDict(); return; }
+    var w=dq[di];
+    $("#dictCounter").textContent="كلمة "+(di+1)+" من "+dq.length;
+    var inp=$("#dictInput"); inp.disabled=false; inp.value=""; inp.className="dict-input";
+    try{ inp.focus(); }catch(e){}
+    $("#dictLetters").innerHTML="";
+    var fb=$("#dictFeedback"); fb.style.display="none"; fb.innerHTML="";
+    setTimeout(function(){ speakWord(w,0.9); }, 200);
+  }
+  function renderLetters(typed, target){
+    var t=(typed||"").toLowerCase(), w=target.toLowerCase(), out="";
+    var max=Math.max(t.length,w.length);
+    for(var i=0;i<max;i++){
+      var c=t[i]||"", g=w[i]||"";
+      var cls = (!c)? "miss" : (c===g? "good":"bad");
+      out += '<span class="'+cls+'">'+(c? esc(c) : "·")+'</span>';
+    }
+    $("#dictLetters").innerHTML=out;
+  }
+  function checkDict(){
+    if(di<0 || di>=dq.length) return;
+    var w=dq[di], inp=$("#dictInput"), val=inp.value.trim();
+    if(!val) return;
+    dTotal++;
+    var ok = norm(val)===norm(w);
+    if(ok){ dRight++; inp.classList.add("ok"); }
+    else {
+      inp.classList.add("no");
+      var m=STATE.missed||[]; if(m.indexOf(w)<0){ m.push(w); STATE.missed=m; persist(); }
+    }
+    renderLetters(val,w);
+    var fb=$("#dictFeedback"); fb.style.display="block"; fb.className="explain "+(ok?"ok":"no");
+    fb.innerHTML = ok? "<b>صح ✓</b> <span class='en'>"+esc(w)+"</span>" : "<b>غلط ✗</b> الصح: <b class='en'>"+esc(w)+"</b>";
+    $("#dictScore").textContent=dRight+" / "+dTotal;
+    var miss=(STATE.missed||[]);
+    $("#dictMissedList").textContent = miss.length? "محتاجة مراجعة: "+miss.slice(-8).join(" · ") : "لسه مفيش كلمات غلط";
+    if(advTimer) clearTimeout(advTimer);
+    advTimer = setTimeout(function(){ advTimer=null; nextDict(); }, ok? 900 : 1700);
+  }
+  function showDict(){
+    if(di<0 || di>=dq.length) return;
+    var w=dq[di];
+    $("#dictInput").value=w; $("#dictInput").classList.add("ok");
+    renderLetters(w,w);
+    var fb=$("#dictFeedback"); fb.style.display="block"; fb.className="explain";
+    fb.innerHTML="<b>الإجابة:</b> <b class='en'>"+esc(w)+"</b> — احفظها وارجع لها في المراجعة.";
+    var m=STATE.missed||[]; if(m.indexOf(w)<0){ m.push(w); STATE.missed=m; persist(); }
+  }
+
+  window.__initFlash = initFlash;
+  window.__initDict = initDict;
+})();
+</script>
+
+<script>
+/* ============================================================
+   التشغيل الأولي
+   ============================================================ */
+(function(){
+  "use strict";
+  var KEY="moamen_unit3_v1";
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+  try{ var st=JSON.parse(localStorage.getItem(KEY))||{}; st.visited=st.visited||{}; st.visited["p-overview"]=1; localStorage.setItem(KEY, JSON.stringify(st)); }catch(e){}
+
+  var pb=$("#progBar"), pt=$("#progTxt");
+  try{
+    var s2=JSON.parse(localStorage.getItem(KEY))||{};
+    var PANELS=["p-overview","p-vocab","p-suffix","p-irregular","p-expr","p-syn","p-rewind","p-flash","p-dict","p-ex"];
+    var SETS=["mcq","match","fill","order","prep","write"];
+    var v=0; PANELS.forEach(function(p){ if(s2.visited && s2.visited[p]) v++; });
+    var d=0; SETS.forEach(function(k){ if(s2.sets && s2.sets[k] && s2.sets[k].done) d++; });
+    var pct=Math.round((v+d)/(PANELS.length+SETS.length)*100);
+    if(pb) pb.style.width=pct+"%"; if(pt) pt.textContent=pct+"%";
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
