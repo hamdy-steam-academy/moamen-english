@@ -11,6 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+/* التبديل بين الوحدات */
+.unit-switch{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;max-width:1120px;margin:12px auto 0;padding:0 18px}
+.unit-switch a{font-size:13px;font-weight:800;color:#5B6B8C;text-decoration:none;padding:6px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;transition:.16s}
+.unit-switch a:hover{color:var(--brand);border-color:#C9D6F5}
+.unit-switch a[aria-current="page"]{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 4px 12px rgba(14,20,36,.2)}
+</style>
 </head>
 <body>
 
@@ -44,6 +51,11 @@
   </div>
   <nav class="nav" id="nav" aria-label="أقسام الوحدة"></nav>
 </header>
+
+<nav class="unit-switch" aria-label="اختيار الوحدة">
+  <a href="./index.html" aria-current="page">الوحدة 1</a>
+  <a href="./unit3.html">الوحدة 3</a>
+</nav>
 
 <main id="main">
   <!-- الأقسام تُبنى تلقائيًا -->
