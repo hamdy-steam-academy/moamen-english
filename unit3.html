@@ -1041,7 +1041,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
       } else {
         sel.classList.add("wrong"); correctBtn.classList.add("correct"); q.classList.add("done-bad");
         ex.className="explain no"; ex.style.display="block";
-        ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(correctBtn.getAttribute("data-t"))+"</b>. "+ (q.getAttribute("data-why")||"");
+        ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(correctBtn.getAttribute("data-t"))+"</b> "+ (q.getAttribute("data-why")||"");
       }
       $$(".opt", q).forEach(function(b){ b.disabled=true; });
     });
@@ -1101,7 +1101,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
       if(ok){ right++; inp.classList.add("ok"); ex.className="explain ok"; }
       else { inp.classList.add("no"); ex.className="explain no"; }
       ex.style.display="block";
-      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة الصح: <b>"+esc(f.a[0])+"</b>. ") + (f.why||"");
+      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة الصح: <b>"+esc(f.a[0])+"</b> ") + (f.why||"");
     });
     return {right:right, total:qs.length};
   }
@@ -1145,7 +1145,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
       if(ok){ right++; q.classList.add("done-good"); ex.className="explain ok"; }
       else { q.classList.add("done-bad"); ex.className="explain no"; }
       ex.style.display="block";
-      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>مش مظبوط ✗</b> الجملة الصح: <b>"+esc(want)+"</b>. ") + "الجملة لازم تبدأ بحرف كبير وتنتهي بنقطة.";
+      ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>مش مظبوط ✗</b> الجملة الصح: <b>"+esc(want)+"</b> ") + "الجملة لازم تبدأ بحرف كبير وتنتهي بنقطة.";
     });
     return {right:right, total:qs.length};
   }
@@ -1172,7 +1172,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
       ex.className = "explain " + (ok? "ok":"no");
       var msg;
       if(!val) msg = "<b>ما كتبتش جملة.</b> ";
-      else if(!hasKw) msg = "<b>نسيت تستخدم </b><b class='en'>"+esc(w.kw[0])+"</b>. ";
+      else if(!hasKw) msg = "<b>نسيت تستخدم </b><b class='en'>"+esc(w.kw[0])+"</b> ";
       else if(words<4) msg = "<b>الجملة قصيرة جدًا.</b> اكتب جملة كاملة (4 كلمات على الأقل). ";
       else msg = "<b>تمام ✓ استخدمت الكلمة في جملة كاملة.</b> ";
       ex.innerHTML = msg + '<div class="model"><b>جملة نموذجية:</b> '+esc(w.model)+'</div>';
@@ -1310,7 +1310,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
           if(sel) sel.classList.add("wrong");
           cb.classList.add("correct"); q.classList.add("done-bad");
           ex.className="explain no"; ex.style.display="block";
-          ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(cb.getAttribute("data-t"))+"</b>. "+(items[i].why||"");
+          ex.innerHTML="<b>غلط ✗</b> الإجابة الصح: <b>"+esc(cb.getAttribute("data-t"))+"</b> "+(items[i].why||"");
         }
       });
       if(done){ done.className="section-done show"; done.textContent = label+": "+right+" من "+qs.length+" صح."; }
@@ -1352,7 +1352,7 @@ var DICT = ["hero","inspire","courage","determined","achievement","respect","sol
         if(ok) right++;
         inp.disabled=true; inp.classList.add(ok?"ok":"no");
         ex.style.display="block"; ex.className="explain "+(ok?"ok":"no");
-        ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة: <b>"+esc(it.want)+"</b>. ")
+        ex.innerHTML = (ok? "<b>صح ✓</b> " : "<b>غلط ✗</b> الإجابة: <b>"+esc(it.want)+"</b> ")
           + "التصريفات: <b class='en'>"+it.p+" — "+it.pa+" — "+it.pp+"</b> ("+it.ar+").";
       });
       var d=$("#irrDone"); d.className="section-done show"; d.textContent="تدريب الأفعال الشاذة: "+right+" من "+qs.length+" صح.";
